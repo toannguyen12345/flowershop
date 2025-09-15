@@ -1,0 +1,17 @@
+{
+  "name": "hoa-tuoi-da-nang",
+  "version": "1.0.0",
+  "description": "Website bán hoa tươi Đà Nẵng",
+  "main": "index.html",
+  "scripts": {
+    "build-css": "sass css/styles.scss css/styles.css --no-source-map",
+    "watch-css": "sass css/styles.scss css/styles.css --no-source-map --watch",
+    "dev": "sass css/styles.scss css/styles.css --no-source-map --watch & start index.html"
+  },
+  "keywords": ["flowers", "ecommerce", "vietnam", "da-nang"],
+  "author": "Hoa Tươi Đà Nẵng",
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.92.1"
+  }
+}

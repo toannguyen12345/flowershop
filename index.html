@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOA TƯƠI ĐÀ NẴNG - Shop Hoa Tươi Chất Lượng</title>
+    <meta name="description" content="Shop hoa tươi Đà Nẵng - Giao hàng nhanh 45 phút, hoa tươi 100%, thiết kế độc đáo">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/homepage.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <span class="welcome-text">Chào mừng bạn đến với Tiệm hoa tươi - Cánh đồng hoa</span>
+            <div class="nav-group">
+                <a href="#" class="nav-top-link">Tài khoản</a>
+                <a href="#" class="nav-top-link">Sản phẩm</a>
+                <a href="#" class="nav-top-link">Hệ thống cửa hàng</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-wrapper">
+            <div class="header-content">
+                <!-- Left side - Logo area -->
+                <div class="header-left">
+                    <div class="logo-container">
+                        <img src="img/canh-dong-hoa-logo.png" alt="Cánh đồng hoa tươi" class="logo-image-1">
+                        <img src="img/canh-dong-hoa-logo-2.png" alt="Hoa tốc 45 phút" class="logo-image-2">
+                    </div>
+                </div>
+                
+                <!-- Right side - Contact info, cart, and search -->
+                <div class="header-right">
+                    <!-- Contact and cart info -->
+                    <div class="header-info">
+                        <div class="contact-info">
+                            <div class="time-info">
+                                <i class="fas fa-clock"></i>
+                                <span>06:30 - 21:00</span>
+                            </div>
+                            <div class="phone-info">
+                                <i class="fas fa-phone"></i>
+                                <span>0989.183.283 - 0935.0937.12</span>
+                            </div>
+                        </div>
+                        <div class="cart-info">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>GIỎ HÀNG</span>
+                            <span class="cart-count">0</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Search bar -->
+                    <div class="search-section">
+                        <div class="search-bar">
+                            <span class="search-label">All</span>
+                            <input type="text" placeholder="Tìm kiếm sản phẩm..." class="search-input">
+                            <button class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa sinh nhật</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa khai trương</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa chúc mừng</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa chia buồn</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Ngày của mẹ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa bó</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa giỏ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa cưới</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Hoa Tulip</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+        <div class="banner-container">
+            <img src="img/canh-dong-hoa-banner.jpg" alt="Banner Cánh đồng hoa" class="banner-image">
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="categories-title">SHOP HOA TƯƠI ĐÀ NẴNG</h2>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- Categories will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Flowers Section -->
+    <section class="birthday-section">
+        <div class="birthday-container">
+            <h2 class="birthday-title">HOA SINH NHẬT ĐÀ NẴNG</h2>
+            <div class="products-grid" id="birthdayProductsGrid">
+                <!-- Birthday products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Opening Flowers Section -->
+    <section class="opening-section">
+        <div class="opening-container">
+            <h2 class="opening-title">HOA KHAI TRƯƠNG ĐÀ NẴNG</h2>
+            <div class="products-grid" id="openingProductsGrid">
+                <!-- Opening products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Condolence Flowers Section -->
+    <section class="condolence-section">
+        <div class="condolence-container">
+            <h2 class="condolence-title">HOA CHIA BUỒN ĐÀ NẴNG</h2>
+            <div class="products-grid" id="condolenceProductsGrid">
+                <!-- Condolence products will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Highlights Section -->
+    <section class="service-highlights-section">
+        <div class="container">
+            <div class="service-highlights-grid">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="service-title">Giao hàng cực nhanh</h3>
+                    <p class="service-description">Miễn phí với đơn hàng trị giá trên 800.000₫</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3 class="service-title">Mua hàng siêu tiết kiệm</h3>
+                    <p class="service-description">Rẻ hơn từ 10% – 30% so với giá thị trường</p>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3 class="service-title">Sản phẩm chính hãng 100%</h3>
+                    <p class="service-description">Sản phẩm được nhập khẩu chính hãng</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews-section">
+        <div class="container">
+            <h2 class="reviews-title">Đánh giá khách hàng</h2>
+            <div class="google-reviews-summary">
+                <h3 class="excellent-text">EXCELLENT</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-count">Based on 70 reviews</p>
+                <div class="google-logo">
+                    <i class="fab fa-google"></i>
+                </div>
+            </div>
+            <div class="reviews-carousel">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">Anh Truong Ng</h4>
+                            <p class="review-date">2024-09-04</p>
+                        </div>
+                        <div class="google-icon">G</div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <i class="fas fa-check-circle verified"></i>
+                    </div>
+                    <p class="review-text">Hoa ở đây rất đẹp và tươi nhé mn oii</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">T</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">Tuấn Nguyễn</h4>
+                            <p class="review-date">2024-09-04</p>
+                        </div>
+                        <div class="google-icon">G</div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <i class="fas fa-check-circle verified"></i>
+                    </div>
+                    <p class="review-text">hoa rất đẹp</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-avatar">h</div>
+                        <div class="reviewer-info">
+                            <h4 class="reviewer-name">huyen nguyen thi</h4>
+                            <p class="review-date">2024-05-20</p>
+                        </div>
+                        <div class="google-icon">G</div>
+                    </div>
+                    <div class="review-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <i class="fas fa-check-circle verified"></i>
+                    </div>
+                    <p class="review-text">Hoa rất tươi đẹp, nhân viên phục vụ tốt</p>
+                </div>
+                <div class="carousel-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section class="promo-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 promo-images">
+                    <div class="promo-image-wrapper promo-image-short">
+                        <img src="img/canhdonghoa-1152x1536.jpg" alt="Cửa hàng hoa Cánh Đồng Hoa" class="img-fluid mb-3">
+                    </div>
+                    <div class="promo-image-wrapper">
+                        <img src="img/z4824026550676_3554bdf45ff45c989e409d318837c2cb.jpg" alt="Bó hoa đẹp" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-6 promo-content">
+                    <h2 class="promo-title">Cam kết chất lượng từ Cánh Đồng Hoa Tươi</h2>
+                    <ul class="promo-commitments">
+                        <li>Hoa tươi 100%, nhập và sử dụng trong ngày</li>
+                        <li>Sản phẩm hoa tươi đến tay khách hàng giống hình 80-90%</li>
+                        <li>Điện hoa 24/7 uy tín, đúng hẹn.</li>
+                        <li>Nhân viên chuyên nghiệp, tư vấn nhiệt tình, hỗ trợ khách hàng hết mình</li>
+                        <li>Chính sách hỗ trợ đổi trả, khắc phục sự cố tốt</li>
+                        <li>Cam kết giá niêm yết: không sử dụng nhiều giá cho một sản phẩm, nếu có phát sinh giá như phí giao hàng, phí thiết kế thì sẽ báo giá trước và được khách xác nhận.</li>
+                        <li>Miễn phí giao hoa nội thành</li>
+                        <li>Ưu đãi phí giao hoa ngoại thành, giảm giá hấp dẫn</li>
+                        <li>Miễn phí banner, thiệp trắng chúc mừng...</li>
+                    </ul>
+                    <p class="promo-description">Điểm cộng lớn tại shop hoa tươi chính là đội ngũ nhân viên giàu kinh nghiệm, nhiệt tình với tính sáng tạo, thẩm mỹ cao nên những bó hoa chúc mừng sinh nhật, lẵng hoa khai trương... tại shop có phần trội hơn về mặt hình thức từ màu sắc đến kiểu dáng thiết kế, bao bì...</p>
+                    <h3 class="promo-section-title">Đa dạng kiểu dáng hoa sự kiện</h3>
+                    <p class="promo-description">Bạn đang cần một bó hoa tròn, một lẵng hoa hai tầng... cho một sự kiện nào đó hay gửi tặng cho một nửa yêu thương của mình.</p>
+                    <div class="promo-features">
+                        <div class="promo-feature-item">Đặt hoa đơn giản – Thanh toán dễ dàng</div>
+                        <div class="promo-feature-item">Giao hoa nhanh chóng, miễn phí với điện hoa 24/7 uy tín</div>
+                    </div>
+                    <p class="promo-description">Việc giao hoa nhanh chóng, chuyên nghiệp, đúng hẹn cùng quá trình bảo quản tốt trong thời gian vận chuyển, đảm bảo giữ được hình dáng thiết kế ban đầu, tránh tình trạng hoa bị hỏng, gãy cành... Đó là lý do, tiệm hoa Cánh Đồng Hoa Tươi Đà Nẵng chiếm trọn tình cảm khách hàng đã và đang sử dụng dịch vụ điện hoa của shop.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <h5>Chính sách công ty</h5>
+                        <ul class="footer-links">
+                            <li><a href="#">Hình thức đặt hàng</a></li>
+                            <li><a href="#">Chính sách thanh toán</a></li>
+                            <li><a href="#">Sử dụng Voucher/ E-voucher</a></li>
+                            <li><a href="#">Chính sách vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả hàng</a></li>
+                            <li><a href="#">Hướng dẫn sử dụng</a></li>
+                            <li><a href="#">Chính sách bảo mật thông tin</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <h5>Hotline liên hệ</h5>
+                        <div class="contact-info">
+                            <p class="hotline">
+                                <i class="fas fa-phone"></i>
+                                0989.183.283
+                            </p>
+                            <p>(Tất cả các ngày trong tuần)</p>
+                            
+                            <h6 style="margin-top: 20px; margin-bottom: 15px;">Kết nối với chúng tôi</h6>
+                            <div class="social-links">
+                                <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="email"><i class="fas fa-envelope"></i></a>
+                                <a href="#" class="phone"><i class="fas fa-phone"></i></a>
+                                <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                            
+                            <h6 style="margin-top: 20px; margin-bottom: 10px;">Chứng nhận</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <h5>Hệ thống cửa hàng</h5>
+                        <div class="contact-info">
+                            <p class="store-info"><strong>Trụ sở chính</strong></p>
+                            <p>827A Ngô Quyền – Sơn Trà – Đà Nẵng</p>
+                            <p class="store-info"><strong>Chi nhánh 1</strong></p>
+                            <p>37 Hoàng Dư Khương - Cẩm Lệ - Đà Nẵng</p>
+                            <p class="store-info"><strong>Chi nhánh 2</strong></p>
+                            <p>80 Võ Văn Kiệt - Sơn Trà - Đà Nẵng</p>
+                            <p class="opening-hours">Giờ mở hàng: 7:00-22:00 hàng ngày</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; Dựng trang bởi Cánh đồng hoa | 319 Huy Cận, Hòa cường bắc, T.P. Đà Nẵng</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-social">
+        <a href="#" class="floating-btn facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="floating-btn zalo">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="#" class="floating-btn phone">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

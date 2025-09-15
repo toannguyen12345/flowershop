@@ -1,0 +1,3561 @@
+{
+  "flowers": [
+    {
+      "id": 1,
+      "name": "Hoa Hồng Đỏ Sinh Nhật",
+      "nameEn": "Red Rose Birthday",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 350000,
+      "description": "Bó hoa hồng đỏ 12 bông tươi thắm, kèm lá xanh và ribbon đẹp mắt. Hoàn hảo cho ngày sinh nhật đặc biệt.",
+      "shortDescription": "Bó hoa hồng đỏ 12 bông cho sinh nhật",
+      "image": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Hồng"
+      ],
+      "sizes": [
+        "12 bông",
+        "24 bông",
+        "36 bông"
+      ],
+      "availability": true,
+      "rating": 4.8,
+      "reviewCount": 128,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc chéo, thay nước hàng ngày, tránh ánh nắng trực tiếp.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 2,
+      "name": "Hoa Tulip Vàng Khai Trương",
+      "nameEn": "Yellow Tulip Grand Opening",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 420000,
+      "description": "Bó hoa tulip vàng 15 bông tươi sáng, mang ý nghĩa thành công và thịnh vượng. Lý tưởng cho khai trương cửa hàng.",
+      "shortDescription": "Bó hoa tulip vàng cho khai trương",
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "15 bông",
+        "25 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.6,
+      "reviewCount": 89,
+      "tags": [
+        "hoa khai trương",
+        "hoa tulip"
+      ],
+      "careInstructions": "Cắt chéo gốc hoa, thay nước hàng ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 3,
+      "name": "Hoa Cúc Trắng Chia Buồn",
+      "nameEn": "White Chrysanthemum Condolence",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 380000,
+      "description": "Vòng hoa cúc trắng thanh khiết, thể hiện sự tôn kính và chia buồn. Phù hợp cho tang lễ và viếng mộ.",
+      "shortDescription": "Vòng hoa cúc trắng chia buồn",
+      "image": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng nhạt"
+      ],
+      "sizes": [
+        "Vòng hoa",
+        "Bó hoa",
+        "Giỏ hoa"
+      ],
+      "availability": true,
+      "rating": 4.9,
+      "reviewCount": 156,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Giữ hoa ở nơi mát mẻ, tránh gió mạnh. Thay nước thường xuyên.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 4,
+      "name": "Hoa Ly Trắng Cưới Hỏi",
+      "nameEn": "White Lily Wedding",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 650000,
+      "description": "Bó hoa ly trắng tinh khôi cho cô dâu, kèm lá xanh và ribbon trắng. Biểu tượng của sự trong trắng và hạnh phúc.",
+      "shortDescription": "Bó hoa ly trắng cho cô dâu",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng nhạt"
+      ],
+      "sizes": [
+        "Bó cô dâu",
+        "Giỏ hoa",
+        "Vòng hoa"
+      ],
+      "availability": true,
+      "rating": 4.7,
+      "reviewCount": 94,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 5,
+      "name": "Hoa Hướng Dương Chúc Mừng",
+      "nameEn": "Sunflower Congratulations",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 480000,
+      "description": "Bó hoa hướng dương 6 bông rực rỡ, mang ý nghĩa lạc quan và thành công. Phù hợp cho chúc mừng và khai trương.",
+      "shortDescription": "Bó hoa hướng dương chúc mừng",
+      "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "6 bông",
+        "12 bông",
+        "18 bông"
+      ],
+      "availability": true,
+      "rating": 4.5,
+      "reviewCount": 67,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Đặt hoa ở nơi có ánh sáng nhẹ, thay nước mỗi 3 ngày.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 6,
+      "name": "Hoa Cẩm Chướng Hồng Ngày Của Mẹ",
+      "nameEn": "Pink Carnation Mother's Day",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 320000,
+      "description": "Bó hoa cẩm chướng hồng 20 bông ngọt ngào, thể hiện tình yêu và lòng biết ơn với mẹ. Hoàn hảo cho ngày của mẹ.",
+      "shortDescription": "Bó hoa cẩm chướng hồng cho mẹ",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Đỏ",
+        "Trắng"
+      ],
+      "sizes": [
+        "20 bông",
+        "30 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.4,
+      "reviewCount": 112,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 7,
+      "name": "Hoa Hồng Trắng Cưới Hỏi",
+      "nameEn": "White Rose Wedding",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 720000,
+      "description": "Bó hoa hồng trắng 24 bông tinh khiết cho cô dâu, kèm lá xanh và ribbon trắng. Biểu tượng của sự thuần khiết.",
+      "shortDescription": "Bó hoa hồng trắng cho cô dâu",
+      "image": "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng nhạt"
+      ],
+      "sizes": [
+        "24 bông",
+        "36 bông",
+        "48 bông"
+      ],
+      "availability": true,
+      "rating": 4.6,
+      "reviewCount": 78,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 8,
+      "name": "Hoa Cúc Vàng Chúc Mừng",
+      "nameEn": "Yellow Chrysanthemum Congratulations",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 380000,
+      "description": "Bó hoa cúc vàng 16 bông rực rỡ, mang ý nghĩa vui vẻ và hạnh phúc. Phù hợp cho các dịp chúc mừng và sinh nhật.",
+      "shortDescription": "Bó hoa cúc vàng chúc mừng",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam",
+        "Trắng"
+      ],
+      "sizes": [
+        "16 bông",
+        "24 bông",
+        "32 bông"
+      ],
+      "availability": true,
+      "rating": 4.3,
+      "reviewCount": 95,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Đặt hoa ở nơi mát mẻ, thay nước mỗi 2-3 ngày.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 9,
+      "name": "Hoa Tulip Đỏ Sinh Nhật",
+      "nameEn": "Red Tulip Birthday",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 450000,
+      "description": "Bó hoa tulip đỏ 18 bông tươi thắm, kèm lá xanh và ribbon đỏ. Hoàn hảo cho ngày sinh nhật đặc biệt.",
+      "shortDescription": "Bó hoa tulip đỏ cho sinh nhật",
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "18 bông",
+        "24 bông",
+        "30 bông"
+      ],
+      "availability": true,
+      "rating": 4.7,
+      "reviewCount": 103,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa tulip"
+      ],
+      "careInstructions": "Cắt chéo gốc hoa, thay nước hàng ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 10,
+      "name": "Hoa Ly Hồng Cưới Hỏi",
+      "nameEn": "Pink Lily Wedding",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 680000,
+      "description": "Bó hoa ly hồng 20 bông tinh khôi cho cô dâu, kèm lá xanh và ribbon hồng. Biểu tượng của sự hạnh phúc và tình yêu.",
+      "shortDescription": "Bó hoa ly hồng cho cô dâu",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng",
+        "Vàng nhạt"
+      ],
+      "sizes": [
+        "20 bông",
+        "30 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.8,
+      "reviewCount": 87,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 11,
+      "name": "Hoa Hồng Hồng Sinh Nhật",
+      "nameEn": "Pink Rose Birthday",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 320000,
+      "description": "Bó hoa hồng hồng 15 bông ngọt ngào, kèm lá xanh và ribbon hồng. Hoàn hảo cho ngày sinh nhật của phái nữ.",
+      "shortDescription": "Bó hoa hồng hồng cho sinh nhật",
+      "image": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Đỏ"
+      ],
+      "sizes": [
+        "15 bông",
+        "25 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.6,
+      "reviewCount": 92,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc chéo, thay nước hàng ngày, tránh ánh nắng trực tiếp.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 12,
+      "name": "Hoa Cúc Trắng Khai Trương",
+      "nameEn": "White Chrysanthemum Grand Opening",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 420000,
+      "description": "Bó hoa cúc trắng 20 bông thanh khiết, mang ý nghĩa thành công và thịnh vượng. Lý tưởng cho khai trương cửa hàng.",
+      "shortDescription": "Bó hoa cúc trắng cho khai trương",
+      "image": "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng nhạt"
+      ],
+      "sizes": [
+        "20 bông",
+        "30 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.5,
+      "reviewCount": 78,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Giữ hoa ở nơi mát mẻ, thay nước thường xuyên.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 13,
+      "name": "Hoa Ly Vàng Chia Buồn",
+      "nameEn": "Yellow Lily Condolence",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 450000,
+      "description": "Vòng hoa ly vàng thanh khiết, thể hiện sự tôn kính và chia buồn. Phù hợp cho tang lễ và viếng mộ.",
+      "shortDescription": "Vòng hoa ly vàng chia buồn",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Trắng"
+      ],
+      "sizes": [
+        "Vòng hoa",
+        "Bó hoa",
+        "Giỏ hoa"
+      ],
+      "availability": true,
+      "rating": 4.8,
+      "reviewCount": 134,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Giữ hoa ở nơi mát mẻ, tránh gió mạnh. Thay nước thường xuyên.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 14,
+      "name": "Hoa Hồng Đỏ Cưới Hỏi",
+      "nameEn": "Red Rose Wedding",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 750000,
+      "description": "Bó hoa hồng đỏ 30 bông tươi thắm cho cô dâu, kèm lá xanh và ribbon đỏ. Biểu tượng của tình yêu nồng cháy.",
+      "shortDescription": "Bó hoa hồng đỏ cho cô dâu",
+      "image": "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Hồng"
+      ],
+      "sizes": [
+        "30 bông",
+        "40 bông",
+        "50 bông"
+      ],
+      "availability": true,
+      "rating": 4.9,
+      "reviewCount": 156,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 15,
+      "name": "Hoa Cẩm Chướng Đỏ Chúc Mừng",
+      "nameEn": "Red Carnation Congratulations",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 380000,
+      "description": "Bó hoa cẩm chướng đỏ 25 bông rực rỡ, mang ý nghĩa tình yêu và chúc mừng. Phù hợp cho các dịp đặc biệt.",
+      "shortDescription": "Bó hoa cẩm chướng đỏ chúc mừng",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "25 bông",
+        "35 bông",
+        "45 bông"
+      ],
+      "availability": true,
+      "rating": 4.4,
+      "reviewCount": 89,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 16,
+      "name": "Hoa Tulip Tím Ngày Của Mẹ",
+      "nameEn": "Purple Tulip Mother's Day",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 420000,
+      "description": "Bó hoa tulip tím 18 bông thanh lịch, thể hiện tình yêu và lòng biết ơn với mẹ. Hoàn hảo cho ngày của mẹ.",
+      "shortDescription": "Bó hoa tulip tím cho mẹ",
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "18 bông",
+        "24 bông",
+        "30 bông"
+      ],
+      "availability": true,
+      "rating": 4.7,
+      "reviewCount": 98,
+      "tags": [
+        "ngày của mẹ",
+        "hoa tulip"
+      ],
+      "careInstructions": "Cắt chéo gốc hoa, thay nước hàng ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 17,
+      "name": "Hoa Cúc Hồng Sinh Nhật",
+      "nameEn": "Pink Chrysanthemum Birthday",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 350000,
+      "description": "Bó hoa cúc hồng 20 bông ngọt ngào, kèm lá xanh và ribbon hồng. Hoàn hảo cho ngày sinh nhật của phái nữ.",
+      "shortDescription": "Bó hoa cúc hồng cho sinh nhật",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Đỏ",
+        "Trắng"
+      ],
+      "sizes": [
+        "20 bông",
+        "30 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.5,
+      "reviewCount": 76,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Đặt hoa ở nơi mát mẻ, thay nước mỗi 2-3 ngày.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 18,
+      "name": "Hoa Ly Trắng Khai Trương",
+      "nameEn": "White Lily Grand Opening",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 480000,
+      "description": "Bó hoa ly trắng 25 bông thanh khiết, mang ý nghĩa thành công và thịnh vượng. Lý tưởng cho khai trương cửa hàng.",
+      "shortDescription": "Bó hoa ly trắng cho khai trương",
+      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng nhạt"
+      ],
+      "sizes": [
+        "25 bông",
+        "35 bông",
+        "45 bông"
+      ],
+      "availability": true,
+      "rating": 4.6,
+      "reviewCount": 85,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 19,
+      "name": "Hoa Hướng Dương Chia Buồn",
+      "nameEn": "Sunflower Condolence",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 420000,
+      "description": "Vòng hoa hướng dương vàng rực rỡ, thể hiện sự tôn kính và chia buồn. Phù hợp cho tang lễ và viếng mộ.",
+      "shortDescription": "Vòng hoa hướng dương chia buồn",
+      "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "Vòng hoa",
+        "Bó hoa",
+        "Giỏ hoa"
+      ],
+      "availability": true,
+      "rating": 4.7,
+      "reviewCount": 112,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Đặt hoa ở nơi có ánh sáng nhẹ, thay nước mỗi 3 ngày.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 20,
+      "name": "Hoa Cẩm Chướng Trắng Cưới Hỏi",
+      "nameEn": "White Carnation Wedding",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 680000,
+      "description": "Bó hoa cẩm chướng trắng 30 bông tinh khiết cho cô dâu, kèm lá xanh và ribbon trắng. Biểu tượng của sự thuần khiết.",
+      "shortDescription": "Bó hoa cẩm chướng trắng cho cô dâu",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng nhạt"
+      ],
+      "sizes": [
+        "30 bông",
+        "40 bông",
+        "50 bông"
+      ],
+      "availability": true,
+      "rating": 4.8,
+      "reviewCount": 94,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2 ngày một lần.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 21,
+      "name": "Hoa Hồng Hồng Hoa Chúc Mừng",
+      "nameEn": "Hồng Rose Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 1155650,
+      "description": "Bó hoa hoa hồng hồng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa hồng hồng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000021?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000021?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000022?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Tím"
+      ],
+      "sizes": [
+        "16 bông",
+        "23 bông",
+        "36 bông"
+      ],
+      "availability": true,
+      "rating": 4.695812638736353,
+      "reviewCount": 175,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 22,
+      "name": "Hoa Baby Breath Trắng Ngày Của Mẹ",
+      "nameEn": "Trắng Baby Breath Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 1452514,
+      "description": "Bó hoa hoa baby breath trắng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa baby breath trắng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000022?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000022?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000023?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng"
+      ],
+      "sizes": [
+        "17 bông",
+        "29 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.280829656995213,
+      "reviewCount": 152,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 23,
+      "name": "Hoa Cẩm Chướng Đỏ Hoa Cưới",
+      "nameEn": "Đỏ Carnation Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 755996,
+      "description": "Bó hoa hoa cẩm chướng đỏ đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cẩm chướng đỏ cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000023?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000023?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000024?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Đỏ"
+      ],
+      "sizes": [
+        "15 bông",
+        "30 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.120337414001655,
+      "reviewCount": 193,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 24,
+      "name": "Hoa Tulip Trắng Hoa Sinh Nhật",
+      "nameEn": "Trắng Tulip Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 985292,
+      "description": "Bó hoa hoa tulip trắng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa tulip trắng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000024?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000024?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000025?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Tím"
+      ],
+      "sizes": [
+        "18 bông",
+        "33 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.139656894285464,
+      "reviewCount": 56,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 25,
+      "name": "Hoa Baby Breath Hồng Hoa Cưới",
+      "nameEn": "Hồng Baby Breath Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 477137,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000025?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000025?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000026?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "12 bông",
+        "27 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.083251246847019,
+      "reviewCount": 133,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 26,
+      "name": "Hoa Cẩm Chướng Hồng Hoa Cưới",
+      "nameEn": "Hồng Carnation Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 1165085,
+      "description": "Bó hoa hoa cẩm chướng hồng đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cẩm chướng hồng cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000026?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000026?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000027?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Đỏ"
+      ],
+      "sizes": [
+        "29 bông",
+        "22 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.087487126267909,
+      "reviewCount": 203,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 27,
+      "name": "Hoa Cúc Hồng Hoa Sinh Nhật",
+      "nameEn": "Hồng Chrysanthemum Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 819701,
+      "description": "Bó hoa hoa cúc hồng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cúc hồng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000027?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000027?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000028?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Hồng"
+      ],
+      "sizes": [
+        "26 bông",
+        "25 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.862878205149668,
+      "reviewCount": 96,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 28,
+      "name": "Hoa Ly Trắng Hoa Chia Buồn",
+      "nameEn": "Trắng Lily Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 635786,
+      "description": "Bó hoa hoa ly trắng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa ly trắng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000028?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000028?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000029?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Cam"
+      ],
+      "sizes": [
+        "19 bông",
+        "24 bông",
+        "38 bông"
+      ],
+      "availability": true,
+      "rating": 4.142054688185167,
+      "reviewCount": 130,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 29,
+      "name": "Hoa Baby Breath Hồng Hoa Chúc Mừng",
+      "nameEn": "Hồng Baby Breath Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 772056,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000029?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000029?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000030?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "23 bông",
+        "39 bông",
+        "39 bông"
+      ],
+      "availability": true,
+      "rating": 4.577993398683883,
+      "reviewCount": 153,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 30,
+      "name": "Hoa Hồng Vàng Hoa Cưới",
+      "nameEn": "Vàng Rose Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 443440,
+      "description": "Bó hoa hoa hồng vàng đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa hồng vàng cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000030?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000030?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000031?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Hồng"
+      ],
+      "sizes": [
+        "14 bông",
+        "39 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.850207493187425,
+      "reviewCount": 174,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 31,
+      "name": "Hoa Cẩm Tú Cầu Xanh Hoa Chúc Mừng",
+      "nameEn": "Xanh Hydrangea Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 1389345,
+      "description": "Bó hoa hoa cẩm tú cầu xanh đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu xanh cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000031?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000031?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000032?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Tím"
+      ],
+      "sizes": [
+        "21 bông",
+        "34 bông",
+        "32 bông"
+      ],
+      "availability": true,
+      "rating": 4.102058744763971,
+      "reviewCount": 114,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 32,
+      "name": "Hoa Hướng Dương Vàng Hoa Sinh Nhật",
+      "nameEn": "Vàng Sunflower Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 743433,
+      "description": "Bó hoa hoa hướng dương vàng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa hướng dương vàng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000032?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000032?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000033?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Vàng"
+      ],
+      "sizes": [
+        "15 bông",
+        "23 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.965004439011061,
+      "reviewCount": 172,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 33,
+      "name": "Hoa Baby Breath Trắng Hoa Khai Trương",
+      "nameEn": "Trắng Baby Breath Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 681625,
+      "description": "Bó hoa hoa baby breath trắng đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa baby breath trắng cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000033?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000033?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000034?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng"
+      ],
+      "sizes": [
+        "20 bông",
+        "27 bông",
+        "32 bông"
+      ],
+      "availability": true,
+      "rating": 4.396783912561183,
+      "reviewCount": 30,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 34,
+      "name": "Hoa Tulip Trắng Hoa Chúc Mừng",
+      "nameEn": "Trắng Tulip Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 1091551,
+      "description": "Bó hoa hoa tulip trắng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa tulip trắng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000034?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000034?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000035?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng"
+      ],
+      "sizes": [
+        "24 bông",
+        "35 bông",
+        "36 bông"
+      ],
+      "availability": true,
+      "rating": 4.104441147146767,
+      "reviewCount": 39,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 35,
+      "name": "Hoa Cát Tường Hồng Hoa Sinh Nhật",
+      "nameEn": "Hồng Lisianthus Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 646579,
+      "description": "Bó hoa hoa cát tường hồng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cát tường hồng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000035?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000035?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000036?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Tím"
+      ],
+      "sizes": [
+        "11 bông",
+        "20 bông",
+        "48 bông"
+      ],
+      "availability": true,
+      "rating": 4.91677175606562,
+      "reviewCount": 189,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 36,
+      "name": "Hoa Ly Trắng Ngày Của Mẹ",
+      "nameEn": "Trắng Lily Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 630368,
+      "description": "Bó hoa hoa ly trắng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa ly trắng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000036?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000036?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000037?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Tím"
+      ],
+      "sizes": [
+        "27 bông",
+        "22 bông",
+        "41 bông"
+      ],
+      "availability": true,
+      "rating": 4.101208497056462,
+      "reviewCount": 157,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 37,
+      "name": "Hoa Baby Breath Hồng Hoa Chia Buồn",
+      "nameEn": "Hồng Baby Breath Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 623248,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000037?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000037?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000038?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Hồng"
+      ],
+      "sizes": [
+        "22 bông",
+        "37 bông",
+        "41 bông"
+      ],
+      "availability": true,
+      "rating": 4.0272050794120755,
+      "reviewCount": 25,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 38,
+      "name": "Hoa Baby Breath Hồng Hoa Cưới",
+      "nameEn": "Hồng Baby Breath Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 443194,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000038?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000038?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000039?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "19 bông",
+        "29 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.498764364501163,
+      "reviewCount": 40,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 39,
+      "name": "Hoa Cẩm Tú Cầu Tím Hoa Sinh Nhật",
+      "nameEn": "Tím Hydrangea Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 385818,
+      "description": "Bó hoa hoa cẩm tú cầu tím đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu tím cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000039?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000039?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000040?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Xanh"
+      ],
+      "sizes": [
+        "15 bông",
+        "22 bông",
+        "39 bông"
+      ],
+      "availability": true,
+      "rating": 4.932132428694322,
+      "reviewCount": 102,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 40,
+      "name": "Hoa Hồng Trắng Hoa Chia Buồn",
+      "nameEn": "Trắng Rose Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 593406,
+      "description": "Bó hoa hoa hồng trắng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa hồng trắng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000040?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000040?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000041?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Tím"
+      ],
+      "sizes": [
+        "13 bông",
+        "32 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.461245686184033,
+      "reviewCount": 151,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 41,
+      "name": "Hoa Hướng Dương Vàng Hoa Chúc Mừng",
+      "nameEn": "Vàng Sunflower Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 915951,
+      "description": "Bó hoa hoa hướng dương vàng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa hướng dương vàng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000041?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000041?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000042?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "27 bông",
+        "22 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.3211796280253445,
+      "reviewCount": 96,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 42,
+      "name": "Hoa Hồng Đỏ Hoa Cưới",
+      "nameEn": "Đỏ Rose Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 590407,
+      "description": "Bó hoa hoa hồng đỏ đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa hồng đỏ cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000042?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000042?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000043?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Vàng"
+      ],
+      "sizes": [
+        "23 bông",
+        "22 bông",
+        "45 bông"
+      ],
+      "availability": true,
+      "rating": 4.905810585274259,
+      "reviewCount": 24,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 43,
+      "name": "Hoa Ly Vàng Hoa Sinh Nhật",
+      "nameEn": "Vàng Lily Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 1341062,
+      "description": "Bó hoa hoa ly vàng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa ly vàng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000043?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000043?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000044?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Vàng"
+      ],
+      "sizes": [
+        "16 bông",
+        "27 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.32382340191722,
+      "reviewCount": 141,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 44,
+      "name": "Hoa Cẩm Chướng Đỏ Hoa Cưới",
+      "nameEn": "Đỏ Carnation Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 558046,
+      "description": "Bó hoa hoa cẩm chướng đỏ đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cẩm chướng đỏ cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000044?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000044?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000045?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Đỏ"
+      ],
+      "sizes": [
+        "26 bông",
+        "29 bông",
+        "45 bông"
+      ],
+      "availability": true,
+      "rating": 4.928048791095,
+      "reviewCount": 160,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 45,
+      "name": "Hoa Cẩm Chướng Tím Hoa Cưới",
+      "nameEn": "Tím Carnation Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 306887,
+      "description": "Bó hoa hoa cẩm chướng tím đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cẩm chướng tím cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000045?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000045?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000046?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng"
+      ],
+      "sizes": [
+        "19 bông",
+        "39 bông",
+        "49 bông"
+      ],
+      "availability": true,
+      "rating": 4.999961555627093,
+      "reviewCount": 100,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 46,
+      "name": "Hoa Ly Vàng Ngày Của Mẹ",
+      "nameEn": "Vàng Lily Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 1440590,
+      "description": "Bó hoa hoa ly vàng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa ly vàng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000046?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000046?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000047?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Trắng"
+      ],
+      "sizes": [
+        "10 bông",
+        "23 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.9881630201505684,
+      "reviewCount": 31,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 47,
+      "name": "Hoa Ly Tím Hoa Cưới",
+      "nameEn": "Tím Lily Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 985066,
+      "description": "Bó hoa hoa ly tím đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa ly tím cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000047?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000047?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000048?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Vàng"
+      ],
+      "sizes": [
+        "27 bông",
+        "24 bông",
+        "41 bông"
+      ],
+      "availability": true,
+      "rating": 4.662144569921306,
+      "reviewCount": 53,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 48,
+      "name": "Hoa Cẩm Chướng Tím Hoa Sinh Nhật",
+      "nameEn": "Tím Carnation Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 1451041,
+      "description": "Bó hoa hoa cẩm chướng tím đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cẩm chướng tím cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000048?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000048?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000049?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng"
+      ],
+      "sizes": [
+        "28 bông",
+        "36 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.451329962357425,
+      "reviewCount": 176,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 49,
+      "name": "Hoa Hướng Dương Vàng Ngày Của Mẹ",
+      "nameEn": "Vàng Sunflower Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 1451911,
+      "description": "Bó hoa hoa hướng dương vàng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa hướng dương vàng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000049?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000049?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000050?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Vàng"
+      ],
+      "sizes": [
+        "28 bông",
+        "24 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.081093011248025,
+      "reviewCount": 193,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 50,
+      "name": "Hoa Ly Tím Hoa Khai Trương",
+      "nameEn": "Tím Lily Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 581475,
+      "description": "Bó hoa hoa ly tím đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa ly tím cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000050?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000050?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000051?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng"
+      ],
+      "sizes": [
+        "20 bông",
+        "32 bông",
+        "31 bông"
+      ],
+      "availability": true,
+      "rating": 4.069457194029311,
+      "reviewCount": 139,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 51,
+      "name": "Hoa Cẩm Tú Cầu Hồng Ngày Của Mẹ",
+      "nameEn": "Hồng Hydrangea Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 948106,
+      "description": "Bó hoa hoa cẩm tú cầu hồng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu hồng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000051?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000051?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000052?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Tím"
+      ],
+      "sizes": [
+        "14 bông",
+        "30 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.347224164880182,
+      "reviewCount": 153,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 52,
+      "name": "Hoa Hồng Hồng Hoa Chia Buồn",
+      "nameEn": "Hồng Rose Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 1295880,
+      "description": "Bó hoa hoa hồng hồng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa hồng hồng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000052?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000052?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000053?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Hồng"
+      ],
+      "sizes": [
+        "29 bông",
+        "39 bông",
+        "46 bông"
+      ],
+      "availability": true,
+      "rating": 4.412172641535191,
+      "reviewCount": 92,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 53,
+      "name": "Hoa Tulip Tím Hoa Sinh Nhật",
+      "nameEn": "Tím Tulip Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 727411,
+      "description": "Bó hoa hoa tulip tím đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa tulip tím cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000053?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000053?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000054?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Cam"
+      ],
+      "sizes": [
+        "23 bông",
+        "37 bông",
+        "46 bông"
+      ],
+      "availability": true,
+      "rating": 4.76927028218298,
+      "reviewCount": 20,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 54,
+      "name": "Hoa Hướng Dương Vàng Hoa Khai Trương",
+      "nameEn": "Vàng Sunflower Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 325589,
+      "description": "Bó hoa hoa hướng dương vàng đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa hướng dương vàng cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000054?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000054?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000055?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "22 bông",
+        "24 bông",
+        "49 bông"
+      ],
+      "availability": true,
+      "rating": 4.976332303672986,
+      "reviewCount": 20,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 55,
+      "name": "Hoa Cúc Trắng Hoa Chúc Mừng",
+      "nameEn": "Trắng Chrysanthemum Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 413464,
+      "description": "Bó hoa hoa cúc trắng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cúc trắng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000055?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000055?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000056?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng"
+      ],
+      "sizes": [
+        "16 bông",
+        "29 bông",
+        "39 bông"
+      ],
+      "availability": true,
+      "rating": 4.749145666621831,
+      "reviewCount": 162,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 56,
+      "name": "Hoa Hồng Tím Hoa Chia Buồn",
+      "nameEn": "Tím Rose Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 330818,
+      "description": "Bó hoa hoa hồng tím đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa hồng tím cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000056?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000056?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000057?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Trắng"
+      ],
+      "sizes": [
+        "15 bông",
+        "35 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.160555237442575,
+      "reviewCount": 117,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 57,
+      "name": "Hoa Hồng Vàng Hoa Sinh Nhật",
+      "nameEn": "Vàng Rose Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 1095052,
+      "description": "Bó hoa hoa hồng vàng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa hồng vàng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000057?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000057?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000058?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Đỏ"
+      ],
+      "sizes": [
+        "27 bông",
+        "33 bông",
+        "49 bông"
+      ],
+      "availability": true,
+      "rating": 4.091235415848787,
+      "reviewCount": 200,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 58,
+      "name": "Hoa Cúc Tím Hoa Khai Trương",
+      "nameEn": "Tím Chrysanthemum Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 543375,
+      "description": "Bó hoa hoa cúc tím đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cúc tím cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000058?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000058?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000059?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Vàng"
+      ],
+      "sizes": [
+        "28 bông",
+        "39 bông",
+        "37 bông"
+      ],
+      "availability": true,
+      "rating": 4.1183066519636,
+      "reviewCount": 214,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 59,
+      "name": "Hoa Cẩm Tú Cầu Hồng Hoa Chúc Mừng",
+      "nameEn": "Hồng Hydrangea Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 826089,
+      "description": "Bó hoa hoa cẩm tú cầu hồng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu hồng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000059?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000059?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000060?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "11 bông",
+        "34 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.157245931517354,
+      "reviewCount": 205,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 60,
+      "name": "Hoa Tulip Tím Hoa Cưới",
+      "nameEn": "Tím Tulip Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 495353,
+      "description": "Bó hoa hoa tulip tím đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa tulip tím cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000060?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000060?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000061?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Tím"
+      ],
+      "sizes": [
+        "11 bông",
+        "32 bông",
+        "41 bông"
+      ],
+      "availability": true,
+      "rating": 4.114456151680646,
+      "reviewCount": 163,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 61,
+      "name": "Hoa Cẩm Chướng Đỏ Hoa Khai Trương",
+      "nameEn": "Đỏ Carnation Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 1431087,
+      "description": "Bó hoa hoa cẩm chướng đỏ đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cẩm chướng đỏ cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000061?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000061?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000062?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Hồng"
+      ],
+      "sizes": [
+        "28 bông",
+        "32 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.838688309327241,
+      "reviewCount": 198,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 62,
+      "name": "Hoa Cẩm Tú Cầu Xanh Hoa Chúc Mừng",
+      "nameEn": "Xanh Hydrangea Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 1362815,
+      "description": "Bó hoa hoa cẩm tú cầu xanh đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu xanh cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000062?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000062?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000063?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Tím"
+      ],
+      "sizes": [
+        "11 bông",
+        "25 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.5237427803285275,
+      "reviewCount": 31,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 63,
+      "name": "Hoa Ly Tím Ngày Của Mẹ",
+      "nameEn": "Tím Lily Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 1135004,
+      "description": "Bó hoa hoa ly tím đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa ly tím cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000063?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000063?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000064?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Tím"
+      ],
+      "sizes": [
+        "20 bông",
+        "35 bông",
+        "42 bông"
+      ],
+      "availability": true,
+      "rating": 4.724618786781235,
+      "reviewCount": 34,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 64,
+      "name": "Hoa Cẩm Tú Cầu Xanh Hoa Chúc Mừng",
+      "nameEn": "Xanh Hydrangea Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 991053,
+      "description": "Bó hoa hoa cẩm tú cầu xanh đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu xanh cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000064?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000064?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000065?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Xanh"
+      ],
+      "sizes": [
+        "27 bông",
+        "27 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.745983449822752,
+      "reviewCount": 178,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 65,
+      "name": "Hoa Ly Tím Hoa Sinh Nhật",
+      "nameEn": "Tím Lily Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 1107270,
+      "description": "Bó hoa hoa ly tím đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa ly tím cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000065?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000065?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000066?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Cam"
+      ],
+      "sizes": [
+        "23 bông",
+        "20 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.403601922335597,
+      "reviewCount": 132,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 66,
+      "name": "Hoa Hồng Đỏ Hoa Chia Buồn",
+      "nameEn": "Đỏ Rose Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 680943,
+      "description": "Bó hoa hoa hồng đỏ đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa hồng đỏ cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000066?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000066?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000067?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Tím"
+      ],
+      "sizes": [
+        "20 bông",
+        "24 bông",
+        "46 bông"
+      ],
+      "availability": true,
+      "rating": 4.9351732398717205,
+      "reviewCount": 147,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 67,
+      "name": "Hoa Lan Vàng Hoa Chúc Mừng",
+      "nameEn": "Vàng Orchid Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 1103152,
+      "description": "Bó hoa hoa lan vàng đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa lan vàng cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000067?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000067?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000068?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Tím"
+      ],
+      "sizes": [
+        "28 bông",
+        "38 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.490907346142243,
+      "reviewCount": 97,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 68,
+      "name": "Hoa Cẩm Chướng Hồng Ngày Của Mẹ",
+      "nameEn": "Hồng Carnation Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 734143,
+      "description": "Bó hoa hoa cẩm chướng hồng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cẩm chướng hồng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000068?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000068?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000069?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "16 bông",
+        "26 bông",
+        "39 bông"
+      ],
+      "availability": true,
+      "rating": 4.5690130554915065,
+      "reviewCount": 214,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 69,
+      "name": "Hoa Cẩm Tú Cầu Xanh Hoa Sinh Nhật",
+      "nameEn": "Xanh Hydrangea Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 561900,
+      "description": "Bó hoa hoa cẩm tú cầu xanh đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu xanh cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000069?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000069?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000070?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Trắng"
+      ],
+      "sizes": [
+        "26 bông",
+        "24 bông",
+        "48 bông"
+      ],
+      "availability": true,
+      "rating": 4.5069787287377165,
+      "reviewCount": 193,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 70,
+      "name": "Hoa Cẩm Chướng Trắng Ngày Của Mẹ",
+      "nameEn": "Trắng Carnation Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 558440,
+      "description": "Bó hoa hoa cẩm chướng trắng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cẩm chướng trắng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000070?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000070?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000071?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Hồng"
+      ],
+      "sizes": [
+        "12 bông",
+        "24 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.750138917209954,
+      "reviewCount": 136,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 71,
+      "name": "Hoa Cúc Vàng Ngày Của Mẹ",
+      "nameEn": "Vàng Chrysanthemum Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 553448,
+      "description": "Bó hoa hoa cúc vàng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cúc vàng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000071?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000071?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000072?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "11 bông",
+        "34 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.942875822240815,
+      "reviewCount": 201,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 72,
+      "name": "Hoa Baby Breath Hồng Hoa Sinh Nhật",
+      "nameEn": "Hồng Baby Breath Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 1123046,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000072?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000072?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000073?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Hồng"
+      ],
+      "sizes": [
+        "15 bông",
+        "27 bông",
+        "32 bông"
+      ],
+      "availability": true,
+      "rating": 4.1966256769232135,
+      "reviewCount": 154,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 73,
+      "name": "Hoa Tulip Cam Ngày Của Mẹ",
+      "nameEn": "Cam Tulip Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 1097579,
+      "description": "Bó hoa hoa tulip cam đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa tulip cam cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000073?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000073?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000074?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Cam",
+        "Hồng"
+      ],
+      "sizes": [
+        "25 bông",
+        "29 bông",
+        "30 bông"
+      ],
+      "availability": true,
+      "rating": 4.359231786006516,
+      "reviewCount": 162,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 74,
+      "name": "Hoa Ly Trắng Hoa Chia Buồn",
+      "nameEn": "Trắng Lily Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 619939,
+      "description": "Bó hoa hoa ly trắng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa ly trắng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000074?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000074?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000075?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng"
+      ],
+      "sizes": [
+        "22 bông",
+        "28 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.918924431233881,
+      "reviewCount": 153,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 75,
+      "name": "Hoa Cúc Cam Hoa Cưới",
+      "nameEn": "Cam Chrysanthemum Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 1478818,
+      "description": "Bó hoa hoa cúc cam đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cúc cam cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000075?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000075?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000076?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Cam",
+        "Cam"
+      ],
+      "sizes": [
+        "25 bông",
+        "37 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.7107751970016665,
+      "reviewCount": 128,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 76,
+      "name": "Hoa Baby Breath Trắng Ngày Của Mẹ",
+      "nameEn": "Trắng Baby Breath Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 757341,
+      "description": "Bó hoa hoa baby breath trắng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa baby breath trắng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000076?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000076?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000077?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Trắng"
+      ],
+      "sizes": [
+        "22 bông",
+        "33 bông",
+        "43 bông"
+      ],
+      "availability": true,
+      "rating": 4.68266371201846,
+      "reviewCount": 198,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 77,
+      "name": "Hoa Cẩm Chướng Đỏ Hoa Khai Trương",
+      "nameEn": "Đỏ Carnation Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 912163,
+      "description": "Bó hoa hoa cẩm chướng đỏ đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cẩm chướng đỏ cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000077?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000077?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000078?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Đỏ"
+      ],
+      "sizes": [
+        "23 bông",
+        "23 bông",
+        "38 bông"
+      ],
+      "availability": true,
+      "rating": 4.856404008850946,
+      "reviewCount": 171,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 78,
+      "name": "Hoa Ly Hồng Hoa Chia Buồn",
+      "nameEn": "Hồng Lily Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 552740,
+      "description": "Bó hoa hoa ly hồng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa ly hồng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000078?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000078?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000079?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Vàng"
+      ],
+      "sizes": [
+        "23 bông",
+        "26 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.112856868091381,
+      "reviewCount": 141,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 79,
+      "name": "Hoa Cát Tường Xanh Hoa Cưới",
+      "nameEn": "Xanh Lisianthus Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 810708,
+      "description": "Bó hoa hoa cát tường xanh đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cát tường xanh cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000079?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000079?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000080?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Trắng"
+      ],
+      "sizes": [
+        "26 bông",
+        "31 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.625787837574222,
+      "reviewCount": 180,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 80,
+      "name": "Hoa Cẩm Tú Cầu Trắng Hoa Sinh Nhật",
+      "nameEn": "Trắng Hydrangea Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 831338,
+      "description": "Bó hoa hoa cẩm tú cầu trắng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu trắng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000080?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000080?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000081?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Xanh"
+      ],
+      "sizes": [
+        "27 bông",
+        "35 bông",
+        "44 bông"
+      ],
+      "availability": true,
+      "rating": 4.074324829763165,
+      "reviewCount": 137,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 81,
+      "name": "Hoa Cẩm Chướng Hồng Hoa Khai Trương",
+      "nameEn": "Hồng Carnation Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 616276,
+      "description": "Bó hoa hoa cẩm chướng hồng đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cẩm chướng hồng cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000081?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000081?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000082?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Vàng"
+      ],
+      "sizes": [
+        "18 bông",
+        "33 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.92125326210978,
+      "reviewCount": 176,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 82,
+      "name": "Hoa Tulip Hồng Hoa Chia Buồn",
+      "nameEn": "Hồng Tulip Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 1202288,
+      "description": "Bó hoa hoa tulip hồng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa tulip hồng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000082?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000082?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000083?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Trắng"
+      ],
+      "sizes": [
+        "27 bông",
+        "33 bông",
+        "35 bông"
+      ],
+      "availability": true,
+      "rating": 4.603182731322371,
+      "reviewCount": 116,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 83,
+      "name": "Hoa Cẩm Tú Cầu Tím Hoa Chia Buồn",
+      "nameEn": "Tím Hydrangea Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 868706,
+      "description": "Bó hoa hoa cẩm tú cầu tím đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu tím cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000083?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000083?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000084?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Xanh"
+      ],
+      "sizes": [
+        "16 bông",
+        "33 bông",
+        "49 bông"
+      ],
+      "availability": true,
+      "rating": 4.727314405266547,
+      "reviewCount": 83,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 84,
+      "name": "Hoa Cẩm Tú Cầu Tím Hoa Khai Trương",
+      "nameEn": "Tím Hydrangea Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 885892,
+      "description": "Bó hoa hoa cẩm tú cầu tím đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu tím cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000084?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000084?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000085?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Trắng"
+      ],
+      "sizes": [
+        "28 bông",
+        "21 bông",
+        "40 bông"
+      ],
+      "availability": true,
+      "rating": 4.6211698235422265,
+      "reviewCount": 34,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 85,
+      "name": "Hoa Cúc Tím Hoa Chúc Mừng",
+      "nameEn": "Tím Chrysanthemum Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 879303,
+      "description": "Bó hoa hoa cúc tím đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cúc tím cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000085?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000085?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000086?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Trắng"
+      ],
+      "sizes": [
+        "12 bông",
+        "21 bông",
+        "34 bông"
+      ],
+      "availability": true,
+      "rating": 4.923298297640754,
+      "reviewCount": 183,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 86,
+      "name": "Hoa Baby Breath Hồng Hoa Sinh Nhật",
+      "nameEn": "Hồng Baby Breath Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 948885,
+      "description": "Bó hoa hoa baby breath hồng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa baby breath hồng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000086?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000086?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000087?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Hồng"
+      ],
+      "sizes": [
+        "11 bông",
+        "21 bông",
+        "38 bông"
+      ],
+      "availability": true,
+      "rating": 4.989046541511712,
+      "reviewCount": 127,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 87,
+      "name": "Hoa Cát Tường Tím Hoa Chia Buồn",
+      "nameEn": "Tím Lisianthus Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 1183878,
+      "description": "Bó hoa hoa cát tường tím đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa cát tường tím cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000087?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000087?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000088?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Tím"
+      ],
+      "sizes": [
+        "23 bông",
+        "31 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.556891082459371,
+      "reviewCount": 180,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 88,
+      "name": "Hoa Ly Tím Hoa Cưới",
+      "nameEn": "Tím Lily Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 1320702,
+      "description": "Bó hoa hoa ly tím đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa ly tím cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000088?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000088?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000089?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng"
+      ],
+      "sizes": [
+        "13 bông",
+        "32 bông",
+        "49 bông"
+      ],
+      "availability": true,
+      "rating": 4.375005530882815,
+      "reviewCount": 180,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 89,
+      "name": "Hoa Cát Tường Xanh Hoa Khai Trương",
+      "nameEn": "Xanh Lisianthus Hoa Khai Trương",
+      "category": "hoa-khai-truong",
+      "categoryName": "Hoa Khai Trương",
+      "price": 762738,
+      "description": "Bó hoa hoa cát tường xanh đẹp mắt, phù hợp cho hoa khai trương.",
+      "shortDescription": "Bó hoa hoa cát tường xanh cho hoa khai trương",
+      "image": "https://images.unsplash.com/photo-1500000000089?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000089?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000090?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Hồng"
+      ],
+      "sizes": [
+        "20 bông",
+        "28 bông",
+        "30 bông"
+      ],
+      "availability": true,
+      "rating": 4.506879049906966,
+      "reviewCount": 138,
+      "tags": [
+        "hoa khai trương",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 90,
+      "name": "Hoa Tulip Trắng Hoa Chia Buồn",
+      "nameEn": "Trắng Tulip Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 511609,
+      "description": "Bó hoa hoa tulip trắng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa tulip trắng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000090?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000090?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000091?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng"
+      ],
+      "sizes": [
+        "25 bông",
+        "27 bông",
+        "48 bông"
+      ],
+      "availability": true,
+      "rating": 4.278752080062273,
+      "reviewCount": 87,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 91,
+      "name": "Hoa Cẩm Chướng Đỏ Ngày Của Mẹ",
+      "nameEn": "Đỏ Carnation Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 425983,
+      "description": "Bó hoa hoa cẩm chướng đỏ đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cẩm chướng đỏ cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000091?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000091?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000092?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Đỏ",
+        "Tím"
+      ],
+      "sizes": [
+        "18 bông",
+        "31 bông",
+        "31 bông"
+      ],
+      "availability": true,
+      "rating": 4.321522993317274,
+      "reviewCount": 159,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 92,
+      "name": "Hoa Ly Vàng Hoa Chia Buồn",
+      "nameEn": "Vàng Lily Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 989080,
+      "description": "Bó hoa hoa ly vàng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa ly vàng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000092?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000092?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000093?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Cam"
+      ],
+      "sizes": [
+        "26 bông",
+        "25 bông",
+        "36 bông"
+      ],
+      "availability": true,
+      "rating": 4.102280548133377,
+      "reviewCount": 190,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": true,
+      "isBestSeller": false
+    },
+    {
+      "id": 93,
+      "name": "Hoa Tulip Vàng Hoa Sinh Nhật",
+      "nameEn": "Vàng Tulip Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 422063,
+      "description": "Bó hoa hoa tulip vàng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa tulip vàng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000093?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000093?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000094?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Vàng",
+        "Vàng"
+      ],
+      "sizes": [
+        "18 bông",
+        "26 bông",
+        "32 bông"
+      ],
+      "availability": true,
+      "rating": 4.523973088860862,
+      "reviewCount": 153,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-4 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 94,
+      "name": "Hoa Cúc Trắng Ngày Của Mẹ",
+      "nameEn": "Trắng Chrysanthemum Ngày Của Mẹ",
+      "category": "ngay-cua-me",
+      "categoryName": "Ngày Của Mẹ",
+      "price": 804120,
+      "description": "Bó hoa hoa cúc trắng đẹp mắt, phù hợp cho ngày của mẹ.",
+      "shortDescription": "Bó hoa hoa cúc trắng cho ngày của mẹ",
+      "image": "https://images.unsplash.com/photo-1500000000094?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000094?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000095?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Vàng"
+      ],
+      "sizes": [
+        "10 bông",
+        "33 bông",
+        "47 bông"
+      ],
+      "availability": true,
+      "rating": 4.004588256570568,
+      "reviewCount": 199,
+      "tags": [
+        "ngày của mẹ",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 95,
+      "name": "Hoa Cát Tường Trắng Hoa Sinh Nhật",
+      "nameEn": "Trắng Lisianthus Hoa Sinh Nhật",
+      "category": "hoa-sinh-nhat",
+      "categoryName": "Hoa Sinh Nhật",
+      "price": 859688,
+      "description": "Bó hoa hoa cát tường trắng đẹp mắt, phù hợp cho hoa sinh nhật.",
+      "shortDescription": "Bó hoa hoa cát tường trắng cho hoa sinh nhật",
+      "image": "https://images.unsplash.com/photo-1500000000095?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000095?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000096?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Trắng",
+        "Tím"
+      ],
+      "sizes": [
+        "15 bông",
+        "24 bông",
+        "42 bông"
+      ],
+      "availability": true,
+      "rating": 4.106215129125518,
+      "reviewCount": 108,
+      "tags": [
+        "hoa sinh nhật",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-4 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 96,
+      "name": "Hoa Cẩm Tú Cầu Tím Hoa Cưới",
+      "nameEn": "Tím Hydrangea Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 715749,
+      "description": "Bó hoa hoa cẩm tú cầu tím đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu tím cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000096?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000096?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000097?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Xanh"
+      ],
+      "sizes": [
+        "19 bông",
+        "33 bông",
+        "36 bông"
+      ],
+      "availability": true,
+      "rating": 4.646179823408215,
+      "reviewCount": 158,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": true,
+      "isBestSeller": true
+    },
+    {
+      "id": 97,
+      "name": "Hoa Cẩm Tú Cầu Tím Hoa Chúc Mừng",
+      "nameEn": "Tím Hydrangea Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 973106,
+      "description": "Bó hoa hoa cẩm tú cầu tím đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cẩm tú cầu tím cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000097?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000097?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000098?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Hồng"
+      ],
+      "sizes": [
+        "15 bông",
+        "26 bông",
+        "30 bông"
+      ],
+      "availability": true,
+      "rating": 4.049037678958031,
+      "reviewCount": 77,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-3 giờ",
+      "isNew": false,
+      "isBestSeller": true
+    },
+    {
+      "id": 98,
+      "name": "Hoa Cúc Tím Hoa Chúc Mừng",
+      "nameEn": "Tím Chrysanthemum Hoa Chúc Mừng",
+      "category": "hoa-chuc-mung",
+      "categoryName": "Hoa Chúc Mừng",
+      "price": 317703,
+      "description": "Bó hoa hoa cúc tím đẹp mắt, phù hợp cho hoa chúc mừng.",
+      "shortDescription": "Bó hoa hoa cúc tím cho hoa chúc mừng",
+      "image": "https://images.unsplash.com/photo-1500000000098?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000098?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000099?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Tím",
+        "Cam"
+      ],
+      "sizes": [
+        "23 bông",
+        "38 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.098425808219868,
+      "reviewCount": 196,
+      "tags": [
+        "hoa chúc mừng",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "2-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 99,
+      "name": "Hoa Hồng Hồng Hoa Chia Buồn",
+      "nameEn": "Hồng Rose Hoa Chia Buồn",
+      "category": "hoa-chia-buon",
+      "categoryName": "Hoa Chia Buồn",
+      "price": 1269366,
+      "description": "Bó hoa hoa hồng hồng đẹp mắt, phù hợp cho hoa chia buồn.",
+      "shortDescription": "Bó hoa hoa hồng hồng cho hoa chia buồn",
+      "image": "https://images.unsplash.com/photo-1500000000099?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000099?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000100?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Hồng",
+        "Tím"
+      ],
+      "sizes": [
+        "16 bông",
+        "21 bông",
+        "33 bông"
+      ],
+      "availability": true,
+      "rating": 4.644854030839543,
+      "reviewCount": 68,
+      "tags": [
+        "hoa chia buồn",
+        "hoa giỏ"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "1-3 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    },
+    {
+      "id": 100,
+      "name": "Hoa Lan Xanh Hoa Cưới",
+      "nameEn": "Xanh Orchid Hoa Cưới",
+      "category": "hoa-cuoi",
+      "categoryName": "Hoa Cưới",
+      "price": 314011,
+      "description": "Bó hoa hoa lan xanh đẹp mắt, phù hợp cho hoa cưới.",
+      "shortDescription": "Bó hoa hoa lan xanh cho hoa cưới",
+      "image": "https://images.unsplash.com/photo-1500000000100?w=400&h=400&fit=crop",
+      "images": [
+        "https://images.unsplash.com/photo-1500000000100?w=400&h=400&fit=crop",
+        "https://images.unsplash.com/photo-1500000000101?w=400&h=400&fit=crop"
+      ],
+      "colors": [
+        "Xanh",
+        "Hồng"
+      ],
+      "sizes": [
+        "15 bông",
+        "30 bông",
+        "37 bông"
+      ],
+      "availability": true,
+      "rating": 4.26972022049682,
+      "reviewCount": 50,
+      "tags": [
+        "hoa cưới",
+        "hoa bó"
+      ],
+      "careInstructions": "Cắt gốc hoa dưới nước, thay nước mỗi 2-3 ngày để hoa tươi lâu hơn.",
+      "deliveryTime": "3-2 giờ",
+      "isNew": false,
+      "isBestSeller": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "hoa-sinh-nhat",
+      "name": "Hoa Sinh Nhật",
+      "count": 20,
+      "description": "Hoa tươi đẹp cho ngày sinh nhật đặc biệt"
+    },
+    {
+      "id": "hoa-khai-truong",
+      "name": "Hoa Khai Trương",
+      "count": 12,
+      "description": "Hoa khai trương cho cửa hàng, công ty"
+    },
+    {
+      "id": "hoa-chia-buon",
+      "name": "Hoa Chia Buồn",
+      "count": 17,
+      "description": "Hoa chia buồn cho các dịp tang lễ"
+    },
+    {
+      "id": "hoa-cuoi",
+      "name": "Hoa Cưới",
+      "count": 20,
+      "description": "Hoa cưới cho cô dâu và các dịp đặc biệt"
+    },
+    {
+      "id": "hoa-chuc-mung",
+      "name": "Hoa Chúc Mừng",
+      "count": 16,
+      "description": "Hoa chúc mừng cho các dịp vui vẻ"
+    },
+    {
+      "id": "ngay-cua-me",
+      "name": "Ngày Của Mẹ",
+      "count": 15,
+      "description": "Hoa tặng mẹ trong ngày đặc biệt"
+    }
+  ],
+  "deliveryInfo": {
+    "freeDeliveryThreshold": 500000,
+    "deliveryFee": 30000,
+    "deliveryTime": "1-4 giờ",
+    "deliveryAreas": [
+      "Nội thành Đà Nẵng",
+      "Quận Hải Châu",
+      "Quận Thanh Khê",
+      "Quận Sơn Trà",
+      "Quận Ngũ Hành Sơn"
+    ]
+  }
+}
