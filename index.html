@@ -66,10 +66,17 @@
                     
                     <!-- Search bar -->
                     <div class="search-section">
-                        <div class="search-bar">
-                            <span class="search-label">All</span>
-                            <input type="text" placeholder="Tìm kiếm sản phẩm..." class="search-input">
-                            <button class="search-btn">
+                        <div class="search-section__bar">
+                            <div class="search-section__category-dropdown">
+                                <span class="search-section__label" id="searchCategoryLabel">All</span>
+                                <i class="fas fa-chevron-down search-section__dropdown-arrow"></i>
+                                <div class="search-section__dropdown-menu" id="categoryDropdownMenu">
+                                    <div class="search-section__dropdown-item" data-category="all">Tất cả</div>
+                                    <!-- Categories will be loaded here by JavaScript -->
+                                </div>
+                            </div>
+                            <input type="text" placeholder="Tìm kiếm sản phẩm..." class="search-input" id="searchInput">
+                            <button class="search-btn" id="searchBtn">
                                 <i class="fas fa-search"></i>
                             </button>
                         </div>
@@ -129,8 +136,39 @@
         </div>
     </section>
 
+    <!-- Search Results Section -->
+    <section class="search-results" id="searchResultsSection" style="display: none;">
+        <div class="container">
+            <h2 class="search-results__title" id="searchResultsTitle">Kết quả tìm kiếm</h2>
+            <!-- Price Filter -->
+            <div class="search-results__price-filter" id="priceFilterSection">
+                <span class="search-results__price-filter-label">Giá:</span>
+                <div class="search-results__price-filter-buttons">
+                    <div class="search-results__price-filter-btn search-results__price-filter-btn--active" data-price-range="all">Tất cả</div>
+                    <div class="search-results__price-filter-btn" data-price-range="300k-500k">300k - 500k</div>
+                    <div class="search-results__price-filter-btn" data-price-range="500k-800k">500k - 800k</div>
+                    <div class="search-results__price-filter-btn" data-price-range="800k-1Tr2">800k - 1Tr2</div>
+                    <div class="search-results__price-filter-btn" data-price-range="1Tr2-2Tr">1Tr2 - 2Tr</div>
+                    <div class="search-results__price-filter-btn" data-price-range="above-2Tr">Trên 2Tr</div>
+                </div>
+            </div>
+            <div class="search-results__grid" id="searchResultsGrid">
+                <!-- Search results will be loaded here by JavaScript -->
+            </div>
+            <!-- Pagination -->
+            <div class="search-results__pagination" id="paginationContainer">
+                <div class="search-results__pagination-info" id="paginationInfo">
+                    <!-- Pagination info will be loaded here -->
+                </div>
+                <div class="search-results__pagination-controls" id="paginationControls">
+                    <!-- Pagination buttons will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Categories Section -->
-    <section class="categories-section">
+    <section class="categories-section" id="categoriesSection">
         <div class="container">
             <h2 class="categories-title">SHOP HOA TƯƠI ĐÀ NẴNG</h2>
             <div class="categories-grid" id="categoriesGrid">
@@ -140,7 +178,7 @@
     </section>
 
     <!-- Birthday Flowers Section -->
-    <section class="birthday-section">
+    <section class="birthday-section" id="birthdaySection">
         <div class="birthday-container">
             <h2 class="birthday-title">HOA SINH NHẬT ĐÀ NẴNG</h2>
             <div class="products-grid" id="birthdayProductsGrid">
@@ -150,7 +188,7 @@
     </section>
 
     <!-- Opening Flowers Section -->
-    <section class="opening-section">
+    <section class="opening-section" id="openingSection">
         <div class="opening-container">
             <h2 class="opening-title">HOA KHAI TRƯƠNG ĐÀ NẴNG</h2>
             <div class="products-grid" id="openingProductsGrid">
@@ -160,7 +198,7 @@
     </section>
 
     <!-- Condolence Flowers Section -->
-    <section class="condolence-section">
+    <section class="condolence-section" id="condolenceSection">
         <div class="condolence-container">
             <h2 class="condolence-title">HOA CHIA BUỒN ĐÀ NẴNG</h2>
             <div class="products-grid" id="condolenceProductsGrid">

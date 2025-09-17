@@ -9,6 +9,11 @@ $(document).ready(function() {
     const $body = $('body');
     let flowerData = [];
     let categories = [];
+    let currentSearchResults = [];
+    let originalSearchResults = []; // Lưu kết quả gốc chưa filter
+    let currentPage = 1;
+    let itemsPerPage = 9;
+    let currentPriceRange = 'all';
     
     // ===== INITIALIZATION =====
     init();
@@ -147,8 +152,69 @@ $(document).ready(function() {
     
     // ===== SEARCH FUNCTIONALITY =====
     function initSearch() {
-        const $searchInput = $('.search-bar input');
-        const $searchBtn = $('.search-bar button');
+        const $searchInput = $('#searchInput');
+        const $searchBtn = $('#searchBtn');
+        const $searchCategoryLabel = $('#searchCategoryLabel');
+        const $categoryDropdown = $('.search-section__category-dropdown');
+        const $categoryDropdownMenu = $('#categoryDropdownMenu');
+        
+        console.log('Initializing search functionality');
+        console.log('Search label found:', $searchCategoryLabel.length);
+        console.log('Dropdown found:', $categoryDropdown.length);
+        console.log('Menu found:', $categoryDropdownMenu.length);
+        
+        // Load categories for dropdown
+        loadSearchCategories();
+        
+        // Set default category to "all" and active
+        window.selectedSearchCategory = 'all';
+        $('.search-section__dropdown-item[data-category="all"]').addClass('active');
+        
+        // Ensure dropdown has basic functionality even if data loading fails
+        setTimeout(() => {
+            if ($categoryDropdownMenu.find('.search-section__dropdown-item').length <= 1) {
+                console.log('Adding fallback categories');
+                const fallbackCategories = [
+                    'Hoa Sinh Nhật',
+                    'Hoa Khai Trương', 
+                    'Hoa Chia Buồn',
+                    'Hoa Chúc Mừng',
+                    'Hoa Cưới',
+                    'Hoa Tulip'
+                ];
+                
+                fallbackCategories.forEach(category => {
+                    const categoryHtml = `
+                        <div class="search-section__dropdown-item" data-category="${category}">
+                            ${category}
+                        </div>
+                    `;
+                    $categoryDropdownMenu.append(categoryHtml);
+                });
+                
+                // Re-bind click handlers
+                $categoryDropdownMenu.off('click', '.search-section__dropdown-item').on('click', '.search-section__dropdown-item', function(e) {
+                    e.stopPropagation();
+                    const category = $(this).data('category');
+                    selectCategory(category, $(this).text());
+                });
+            }
+        }, 1000);
+        
+        // Dropdown toggle
+        $searchCategoryLabel.on('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            console.log('Search label clicked');
+            toggleCategoryDropdown();
+        });
+        
+        // Close dropdown when clicking outside
+        $(document).on('click', function(e) {
+            if (!$(e.target).closest('.search-section__category-dropdown').length) {
+                closeCategoryDropdown();
+            }
+        });
         
         // Search button click
         $searchBtn.on('click', function(e) {
@@ -164,15 +230,153 @@ $(document).ready(function() {
             }
         });
         
-        // Search suggestions
+        // Search input handling (no suggestions)
         $searchInput.on('input', function() {
             const query = $(this).val();
-            if (query.length > 2) {
-                showSearchSuggestions(query);
-            } else {
-                hideSearchSuggestions();
+            // Nếu search input trống, clear search results và hiện lại sections
+            if (query.length === 0) {
+                clearSearchResults();
             }
         });
+    }
+    
+    function loadSearchCategories() {
+        fetchFlowerData().then(flowers => {
+            const categories = getUniqueCategories(flowers);
+            const $dropdownMenu = $('#categoryDropdownMenu');
+            
+            // Clear existing items except "Tất cả"
+            $dropdownMenu.find('.search-section__dropdown-item:not([data-category="all"])').remove();
+            
+            // Add categories to dropdown
+            categories.forEach(category => {
+                const categoryHtml = `
+                    <div class="dropdown-item" data-category="${category.name}">
+                        ${category.name}
+                    </div>
+                `;
+                $dropdownMenu.append(categoryHtml);
+            });
+            
+            // Add click handlers for category items (use event delegation)
+            $dropdownMenu.off('click', '.dropdown-item').on('click', '.dropdown-item', function(e) {
+                e.stopPropagation();
+                const category = $(this).data('category');
+                selectCategory(category, $(this).text());
+            });
+            
+            console.log('Categories loaded:', categories);
+            
+        }).catch(error => {
+            console.error('Error loading search categories:', error);
+            // Fallback with static categories
+            const staticCategories = [
+                { name: 'Hoa Sinh Nhật' },
+                { name: 'Hoa Khai Trương' },
+                { name: 'Hoa Chia Buồn' },
+                { name: 'Hoa Chúc Mừng' },
+                { name: 'Hoa Cưới' },
+                { name: 'Hoa Tulip' }
+            ];
+            
+            const $dropdownMenu = $('#categoryDropdownMenu');
+            $dropdownMenu.find('.search-section__dropdown-item:not([data-category="all"])').remove();
+            
+            staticCategories.forEach(category => {
+                const categoryHtml = `
+                    <div class="dropdown-item" data-category="${category.name}">
+                        ${category.name}
+                    </div>
+                `;
+                $dropdownMenu.append(categoryHtml);
+            });
+            
+            $dropdownMenu.off('click', '.dropdown-item').on('click', '.dropdown-item', function(e) {
+                e.stopPropagation();
+                const category = $(this).data('category');
+                selectCategory(category, $(this).text());
+            });
+        });
+    }
+    
+    function toggleCategoryDropdown() {
+        const $dropdown = $('.search-section__category-dropdown');
+        const $menu = $('#categoryDropdownMenu');
+        
+        console.log('Toggle dropdown clicked');
+        console.log('Dropdown element:', $dropdown.length);
+        console.log('Menu element:', $menu.length);
+        
+        $dropdown.toggleClass('active');
+        $menu.toggleClass('show');
+        
+        console.log('Dropdown active class:', $dropdown.hasClass('active'));
+        console.log('Menu show class:', $menu.hasClass('show'));
+    }
+    
+    function closeCategoryDropdown() {
+        const $dropdown = $('.search-section__category-dropdown');
+        const $menu = $('#categoryDropdownMenu');
+        
+        $dropdown.removeClass('active');
+        $menu.removeClass('show');
+    }
+    
+    function selectCategory(category, categoryName) {
+        const $label = $('#searchCategoryLabel');
+        const $dropdownItems = $('.search-section__dropdown-item');
+        
+        // Update label
+        $label.text(categoryName);
+        
+        // Update active state
+        $dropdownItems.removeClass('active');
+        $(`.search-section__dropdown-item[data-category="${category}"]`).addClass('active');
+        
+        // Close dropdown
+        closeCategoryDropdown();
+        
+        // Store selected category for search
+        window.selectedSearchCategory = category;
+        
+        // Nếu chọn "Tất cả" thì clear search results
+        if (category === 'all') {
+            clearSearchResults();
+            showNotification('Đã chọn tất cả danh mục', 'info');
+        } else {
+            // Tự động search theo category đã chọn
+            searchByCategory(category, categoryName);
+        }
+    }
+    
+    function searchByCategory(category, categoryName) {
+        if (!flowerData) {
+            showNotification('Dữ liệu sản phẩm chưa sẵn sàng', 'warning');
+            return;
+        }
+        
+        // Filter sản phẩm theo category
+        const filteredResults = flowerData.filter(flower => 
+            flower.categoryName === category
+        );
+        
+        if (filteredResults.length > 0) {
+            // Lưu kết quả search gốc
+            originalSearchResults = filteredResults;
+            currentSearchResults = filteredResults;
+            currentPage = 1;
+            
+            // Ẩn các section hiện tại
+            hideMainSections();
+            
+            // Hiển thị search results section với phân trang
+            showSearchResultsSection(`Danh mục: ${categoryName}`, filteredResults);
+            
+            // Hiển thị thông báo
+            showNotification(`Tìm thấy ${filteredResults.length} sản phẩm trong danh mục "${categoryName}"`, 'success');
+        } else {
+            showNotification(`Không có sản phẩm nào trong danh mục "${categoryName}"`, 'warning');
+        }
     }
     
     function performSearch(query) {
@@ -183,60 +387,295 @@ $(document).ready(function() {
         }
     }
     
-    function showSearchSuggestions(query) {
-        if (!flowerData) {
-            return;
-        }
-
-        // Lấy suggestions từ dữ liệu hoa thực tế
-        const suggestions = flowerData
-            .map(flower => flower.name)
-            .filter(name => name.toLowerCase().includes(query.toLowerCase()))
-            .slice(0, 6); // Giới hạn 6 suggestions
-        
-        // Create suggestions dropdown
-        let suggestionsHtml = '<div class="search-suggestions">';
-        suggestions.forEach(suggestion => {
-            suggestionsHtml += `<div class="suggestion-item" data-query="${suggestion}">${suggestion}</div>`;
-        });
-        suggestionsHtml += '</div>';
-        
-        // Remove existing suggestions
-        $('.search-suggestions').remove();
-        
-        // Add new suggestions
-        if (suggestions.length > 0) {
-            $('.search-bar').append(suggestionsHtml);
-            
-            // Handle suggestion clicks
-            $('.suggestion-item').on('click', function() {
-                const selectedQuery = $(this).data('query');
-                $searchInput.val(selectedQuery);
-                hideSearchSuggestions();
-                performSearch(selectedQuery);
-            });
-        }
-    }
-    
-    function hideSearchSuggestions() {
-        $('.search-suggestions').remove();
-    }
     
     function showSearchResults(query, results) {
-        // Implement search results display
         if (results && results.length > 0) {
-            // Hiển thị kết quả tìm kiếm
-            showNotification(`Tìm thấy ${results.length} sản phẩm cho "${query}"`, 'success');
+            // Lưu kết quả search gốc và reset về trang 1
+            originalSearchResults = results;
+            currentSearchResults = results;
+            currentPage = 1;
             
-            // Có thể cập nhật UI để hiển thị kết quả
-            updateSearchResultsDisplay(results);
+            // Ẩn các section hiện tại
+            hideMainSections();
+            
+            // Hiển thị search results section với phân trang
+            showSearchResultsSection(query, results);
+            
+            // Hiển thị thông báo
+            showNotification(`Tìm thấy ${results.length} sản phẩm cho "${query}"`, 'success');
         } else {
             showNotification(`Không tìm thấy sản phẩm nào cho "${query}"`, 'warning');
         }
     }
 
-    function updateSearchResultsDisplay(results) {
-        // Logic để cập nhật hiển thị kết quả tìm kiếm
+    function hideMainSections() {
+        // Ẩn các section chính
+        $('.banner-section').hide();
+        $('#categoriesSection').hide();
+        $('#birthdaySection').hide();
+        $('#openingSection').hide();
+        $('#condolenceSection').hide();
+    }
+
+    function showMainSections() {
+        // Hiển thị lại các section chính
+        $('.banner-section').show();
+        $('#categoriesSection').show();
+        $('#birthdaySection').show();
+        $('#openingSection').show();
+        $('#condolenceSection').show();
+    }
+
+    function showSearchResultsSection(query, results) {
+        const $searchSection = $('#searchResultsSection');
+        const $searchTitle = $('#searchResultsTitle');
+        const $searchGrid = $('#searchResultsGrid');
+        
+        // Cập nhật tiêu đề
+        $searchTitle.text(`Kết quả tìm kiếm cho "${query}" (${results.length} sản phẩm)`);
+        
+        // Reset price filter về "Tất cả"
+        currentPriceRange = 'all';
+        $('.search-results__price-filter-btn').removeClass('active');
+        $('.search-results__price-filter-btn[data-price-range="all"]').addClass('active');
+        
+        // Hiển thị sản phẩm cho trang hiện tại
+        displaySearchResultsPage();
+        
+        // Hiển thị pagination
+        displayPagination();
+        
+        // Khởi tạo price filter
+        initPriceFilter();
+        
+        // Hiển thị section
+        $searchSection.show();
+        
+        // Scroll đến section search results
+        $('html, body').animate({
+            scrollTop: $searchSection.offset().top - 100
+        }, 500);
+    }
+    
+    function initPriceFilter() {
+        $('.search-results__price-filter-btn').off('click').on('click', function() {
+            const priceRange = $(this).data('price-range');
+            
+            // Update active button
+            $('.search-results__price-filter-btn').removeClass('active');
+            $(this).addClass('active');
+            
+            // Filter by price range
+            filterByPriceRange(priceRange);
+        });
+    }
+    
+    function filterByPriceRange(priceRange) {
+        currentPriceRange = priceRange;
+        currentPage = 1; // Reset về trang 1
+        
+        let filteredResults = originalSearchResults; // Filter từ kết quả gốc
+        
+        if (priceRange !== 'all') {
+            filteredResults = originalSearchResults.filter(product => {
+                const price = product.price;
+                
+                switch(priceRange) {
+                    case '300k-500k':
+                        return price >= 300000 && price < 500000;
+                    case '500k-800k':
+                        return price >= 500000 && price < 800000;
+                    case '800k-1Tr2':
+                        return price >= 800000 && price < 1200000;
+                    case '1Tr2-2Tr':
+                        return price >= 1200000 && price < 2000000;
+                    case 'above-2Tr':
+                        return price >= 2000000;
+                    default:
+                        return true;
+                }
+            });
+        }
+        
+        // Cập nhật kết quả hiện tại
+        currentSearchResults = filteredResults;
+        
+        // Hiển thị lại sản phẩm và pagination
+        displaySearchResultsPage();
+        displayPagination();
+        
+        // Cập nhật tiêu đề
+        const originalQuery = $('#searchResultsTitle').text().split(' (')[0];
+        $('#searchResultsTitle').text(`${originalQuery} (${filteredResults.length} sản phẩm)`);
+    }
+    
+    function displaySearchResultsPage() {
+        const $searchGrid = $('#searchResultsGrid');
+        const startIndex = (currentPage - 1) * itemsPerPage;
+        const endIndex = startIndex + itemsPerPage;
+        const pageResults = currentSearchResults.slice(startIndex, endIndex);
+        
+        // Xóa kết quả cũ
+        $searchGrid.empty();
+        
+        // Hiển thị kết quả cho trang hiện tại
+        pageResults.forEach(product => {
+            const productHtml = `
+                <div class="search-results__product-card" data-product-id="${product.id}">
+                    <img src="${product.image}" alt="${product.name}" class="search-results__product-card-image">
+                    <div class="search-results__product-card-info">
+                        <div class="search-results__product-card-code">Mã SP: ${product.id}</div>
+                        <div class="search-results__product-card-name">${product.name}</div>
+                        <div class="search-results__product-card-price">${formatPrice(product.price)}₫</div>
+                        <div class="search-results__product-card-description">${product.description || product.shortDescription || ''}</div>
+                        <button class="search-results__product-card-add-btn" 
+                                data-product-id="${product.id}" 
+                                data-product-name="${product.name}" 
+                                data-product-price="${product.price}">
+                            Thêm vào giỏ
+                        </button>
+                    </div>
+                </div>
+            `;
+            $searchGrid.append(productHtml);
+        });
+        
+        // Thêm event handlers cho các nút add to cart
+        $searchGrid.off('click', '.search-results__product-card-add-btn').on('click', '.search-results__product-card-add-btn', function(e) {
+            e.stopPropagation();
+            const productId = $(this).data('product-id');
+            const productName = $(this).data('product-name');
+            const productPrice = $(this).data('product-price');
+            
+            if (window.FlowerShop && window.FlowerShop.addToCart) {
+                window.FlowerShop.addToCart(productId, productName, productPrice);
+            } else {
+                showNotification('Chức năng giỏ hàng chưa sẵn sàng', 'warning');
+            }
+        });
+    }
+    
+    function displayPagination() {
+        const totalItems = currentSearchResults.length;
+        const totalPages = Math.ceil(totalItems / itemsPerPage);
+        const startItem = (currentPage - 1) * itemsPerPage + 1;
+        const endItem = Math.min(currentPage * itemsPerPage, totalItems);
+        
+        // Cập nhật thông tin pagination
+        const $paginationInfo = $('#paginationInfo');
+        $paginationInfo.html(`
+            Hiển thị <span class="results-count">${startItem}-${endItem}</span> 
+            trong tổng số <span class="results-count">${totalItems}</span> sản phẩm
+        `);
+        
+        // Tạo nút pagination
+        const $paginationControls = $('#paginationControls');
+        $paginationControls.empty();
+        
+        // Nút Previous
+        const prevBtn = `
+            <button class="search-results__pagination-btn search-results__pagination-btn--prev" ${currentPage === 1 ? 'disabled' : ''}>
+                <i class="fas fa-chevron-left"></i> Trước
+            </button>
+        `;
+        $paginationControls.append(prevBtn);
+        
+        // Nút số trang
+        const $numbersContainer = $('<div class="search-results__pagination-numbers"></div>');
+        
+        // Logic hiển thị số trang
+        let startPage = Math.max(1, currentPage - 2);
+        let endPage = Math.min(totalPages, currentPage + 2);
+        
+        // Điều chỉnh để luôn hiển thị 5 trang nếu có thể
+        if (endPage - startPage < 4) {
+            if (startPage === 1) {
+                endPage = Math.min(totalPages, startPage + 4);
+        } else {
+                startPage = Math.max(1, endPage - 4);
+            }
+        }
+        
+        // Trang đầu
+        if (startPage > 1) {
+            $numbersContainer.append(`<button class="search-results__pagination-btn" data-page="1">1</button>`);
+            if (startPage > 2) {
+                $numbersContainer.append(`<span class="search-results__pagination-ellipsis">...</span>`);
+            }
+        }
+        
+        // Các trang giữa
+        for (let i = startPage; i <= endPage; i++) {
+            const activeClass = i === currentPage ? 'active' : '';
+            $numbersContainer.append(`<button class="search-results__pagination-btn ${activeClass}" data-page="${i}">${i}</button>`);
+        }
+        
+        // Trang cuối
+        if (endPage < totalPages) {
+            if (endPage < totalPages - 1) {
+                $numbersContainer.append(`<span class="search-results__pagination-ellipsis">...</span>`);
+            }
+            $numbersContainer.append(`<button class="search-results__pagination-btn" data-page="${totalPages}">${totalPages}</button>`);
+        }
+        
+        $paginationControls.append($numbersContainer);
+        
+        // Nút Next
+        const nextBtn = `
+            <button class="search-results__pagination-btn search-results__pagination-btn--next" ${currentPage === totalPages ? 'disabled' : ''}>
+                Sau <i class="fas fa-chevron-right"></i>
+            </button>
+        `;
+        $paginationControls.append(nextBtn);
+        
+        // Thêm event handlers
+        $paginationControls.off('click', '.search-results__pagination-btn').on('click', '.search-results__pagination-btn', function() {
+            if ($(this).is(':disabled')) return;
+            
+            const page = parseInt($(this).data('page'));
+            if (page && page !== currentPage) {
+                goToPage(page);
+            }
+        });
+    }
+    
+    function goToPage(page) {
+        const totalPages = Math.ceil(currentSearchResults.length / itemsPerPage);
+        if (page < 1 || page > totalPages) return;
+        
+        currentPage = page;
+        displaySearchResultsPage();
+        displayPagination();
+        
+        // Scroll lên đầu section
+        const $searchSection = $('#searchResultsSection');
+        $('html, body').animate({
+            scrollTop: $searchSection.offset().top - 100
+        }, 300);
+    }
+
+    function clearSearchResults() {
+        // Reset pagination
+        currentSearchResults = [];
+        originalSearchResults = [];
+        currentPage = 1;
+        
+        // Reset category selection
+        window.selectedSearchCategory = 'all';
+        $('#searchCategoryLabel').text('All');
+        $('.search-section__dropdown-item').removeClass('active');
+        $('.search-section__dropdown-item[data-category="all"]').addClass('active');
+        
+        // Reset price filter
+        currentPriceRange = 'all';
+        $('.search-results__price-filter-btn').removeClass('active');
+        $('.search-results__price-filter-btn[data-price-range="all"]').addClass('active');
+        
+        // Ẩn search results section
+        $('#searchResultsSection').hide();
+        
+        // Hiển thị lại các section chính
+        showMainSections();
     }
     
     // ===== ANIMATIONS =====
@@ -533,11 +972,21 @@ $(document).ready(function() {
             return Promise.resolve([]);
         }
 
-        const searchResults = flowerData.filter(flower => 
+        let filteredFlowers = flowerData;
+        
+        // Filter by selected category if not "all"
+        if (window.selectedSearchCategory && window.selectedSearchCategory !== 'all') {
+            filteredFlowers = flowerData.filter(flower => 
+                flower.categoryName === window.selectedSearchCategory
+            );
+        }
+
+        // Search within filtered results
+        const searchResults = filteredFlowers.filter(flower => 
             flower.name.toLowerCase().includes(query.toLowerCase()) ||
-            flower.nameEn.toLowerCase().includes(query.toLowerCase()) ||
-            flower.description.toLowerCase().includes(query.toLowerCase()) ||
-            flower.tags.some(tag => tag.toLowerCase().includes(query.toLowerCase()))
+            (flower.nameEn && flower.nameEn.toLowerCase().includes(query.toLowerCase())) ||
+            (flower.description && flower.description.toLowerCase().includes(query.toLowerCase())) ||
+            (flower.tags && flower.tags.some(tag => tag.toLowerCase().includes(query.toLowerCase())))
         );
 
         return Promise.resolve(searchResults);
@@ -1002,34 +1451,6 @@ $(document).ready(function() {
 // ===== CSS FOR DYNAMIC ELEMENTS =====
 const dynamicStyles = `
 <style>
-/* Search Suggestions */
-.search-suggestions {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    background: white;
-    border: 1px solid #e0e0e0;
-    border-top: none;
-    border-radius: 0 0 10px 10px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    z-index: 1000;
-}
-
-.suggestion-item {
-    padding: 10px 15px;
-    cursor: pointer;
-    border-bottom: 1px solid #f0f0f0;
-    transition: background-color 0.2s;
-}
-
-.suggestion-item:hover {
-    background-color: #f8f9fa;
-}
-
-.suggestion-item:last-child {
-    border-bottom: none;
-}
 
 /* Notifications */
 .notification {
