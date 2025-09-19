@@ -1,8 +1,9 @@
 @use "sass:color";
+@use "sass:map";
 @import "base.css";
 
 // ===== VARIABLES =====
-// Chỉ giữ lại những biến cần thiết cho tính toán màu sắc
+// Colors
 $primary-color: #04b2f7;
 $primary-hover: #0388c4;
 $primary-green: #2d5a27;
@@ -10,23 +11,72 @@ $light-green: #4a7c59;
 $header-green: #49860D;
 $accent-brown: #8b4513;
 $beige: #f5f5dc;
+$success-color: #28a745;
+$danger-color: #dc3545;
+$warning-color: #ffc107;
+$info-color: #17a2b8;
+$light-color: #f8f9fa;
+$dark-color: #343a40;
 
+// Text colors
+$text-color: #333;
+$text-dark: #333333;
+$text-light: #666;
+$text-muted: #888;
+$text-white: #fff;
+$text-black: #000;
+$text-red: #ff0000;
+$text-yellow: #fbbf24;
+
+// Background colors
 $white: #ffffff;
 $black: #000000;
-$text-dark: #333333;
-$text-light: #666666;
-$text-muted: #888888;
+$background-white: #fff;
+$background-light: #f5f5f5;
+$background-ads: #f8f9fa;
+$background-dark: #000;
+$background-overlay: rgba(0, 0, 0, 0.5);
 
-$border-light: #e0e0e0;
-$border-dark: #cccccc;
-$background-light: #f8f9fa;
-$background-dark: #f5f5f5;
+// Border colors
+$border-color: #eee;
+$border-light: #f0f0f0;
+$border-dark: #ddd;
+$border-primary: $primary-color;
+$border-red: #ff0000;
 
+// Layout
+$max-width: 1200px;
+$container-padding: 20px;
+
+// Border radius
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 16px;
+$border-radius-xl: 20px;
+$border-radius-full: 50%;
+
+// Transitions
+$transition: all 0.3s ease;
+$transition-fast: all 0.2s ease;
+$transition-slow: all 0.5s ease;
+
+// Shadows
+$box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+$box-shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+$box-shadow-lg: 0 10px 30px rgba(0,0,0,0.2);
 $shadow-light: rgba(0, 0, 0, 0.1);
 $shadow-medium: rgba(0, 0, 0, 0.15);
 $shadow-heavy: rgba(0, 0, 0, 0.2);
 
-$success-color: #28a745;
+// Breakpoints
+$breakpoints: (
+  'xs': 480px,
+  'sm': 768px,
+  'md': 992px,
+  'lg': 1200px,
+  'xl': 1400px
+);
+
 $warning-color: #ffc107;
 $danger-color: #dc3545;
 $info-color: #17a2b8;
@@ -62,6 +112,12 @@ $breakpoints: (
       @content;
     }
   }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 @mixin flex-layout($justify: center, $align: center, $direction: row) {
@@ -324,11 +380,11 @@ $breakpoints: (
           display: flex;
           align-items: center;
           gap: 8px;
-          color: var(--text-black);
+          color: $text-black;
           font-size: 0.9rem;
 
           i {
-            color: var(--text-black);
+            color: $text-black;
             font-size: 0.8rem;
           }
         }
@@ -338,28 +394,26 @@ $breakpoints: (
         display: flex;
         align-items: center;
         gap: 8px;
-        color: var(--text-black);
+        color: $text-black;
         font-weight: 500;
         font-size: 0.9rem;
         position: relative;
         text-decoration: none;
         cursor: pointer;
-        transition: var(--transition);
+        transition: $transition;
 
         i {
-          color: var(--text-black);
+          color: $text-black;
           font-size: 1.1rem;
         }
 
         .cart-count {
-          background: var(--success-color);
-          color: var(--background-white);
+          background: $success-color;
+          color: $background-white;
           border-radius: 50%;
           width: 20px;
           height: 20px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           font-size: 0.7rem;
           font-weight: 600;
           position: absolute;
@@ -368,7 +422,7 @@ $breakpoints: (
         }
 
         &:hover {
-          color: var(--success-color);
+          color: $success-color;
           transform: translateY(-1px);
         }
       }
@@ -401,9 +455,9 @@ $breakpoints: (
 
       &__label {
         padding: 10px 15px;
-        background: var(--background-white);
-        border: 2px solid var(--border-light);
-        color: var(--text-black);
+        background: $background-white;
+        border: 2px solid $border-light;
+        color: $text-black;
         font-size: 0.9rem;
         white-space: nowrap;
         cursor: pointer;
@@ -414,18 +468,17 @@ $breakpoints: (
         transition: $transition;
         min-width: 120px;
         height: 42px;
-        box-sizing: border-box;
         line-height: 1;
 
         &:hover {
-          border-color: var(--primary-color);
+          border-color: $primary-color;
         }
       }
 
       &__dropdown-arrow {
         font-size: 0.8rem;
-        color: var(--text-muted);
-        transition: var(--transition);
+        color: $text-muted;
+        transition: $transition;
         margin-left: auto;
       }
 
@@ -457,9 +510,9 @@ $breakpoints: (
       &__dropdown-item {
         padding: 12px 15px;
         cursor: pointer;
-        color: var(--text-color);
+        color: $text-color;
         font-size: 0.9rem;
-        transition: var(--transition);
+        transition: $transition;
         border-bottom: 1px solid $border-light;
         white-space: nowrap;
 
@@ -468,13 +521,13 @@ $breakpoints: (
         }
 
         &:hover {
-          background: var(--background-light);
-          color: var(--success-color);
+          background: $background-light;
+          color: $success-color;
         }
 
         &--active {
-          background: var(--success-color);
-          color: var(--background-white);
+          background: $success-color;
+          color: $background-white;
         }
       }
 
@@ -486,31 +539,27 @@ $breakpoints: (
         font-size: 0.9rem;
         min-width: 300px;
         height: 42px;
-        box-sizing: border-box;
         line-height: 1;
 
         &:focus {
-          border-color: var(--primary-color);
+          border-color: $primary-color;
         }
 
         &::placeholder {
-          color: var(--text-muted);
+          color: $text-muted;
         }
       }
 
       .search-btn {
         padding: 10px 20px;
-        background: var(--success-color);
-        color: var(--background-white);
-        border: 2px solid var(--success-color);
+          background: $success-color;
+          color: $background-white;
+        border: 2px solid $success-color;
         border-left: none;
         cursor: pointer;
         transition: all 0.3s ease;
         height: 42px;
-        box-sizing: border-box;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        @include flex-center;
 
         &:hover {
           background: color.adjust($success-color, $lightness: -10%);
@@ -697,9 +746,7 @@ $breakpoints: (
         height: 35px;
         background: $background-light;
         border-radius: $border-radius-full;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        @include flex-center;
         color: $text-light;
         transition: $transition;
         font-size: 16px;
@@ -781,9 +828,7 @@ $breakpoints: (
   }
 
   &__price-filter {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include flex-center;
     margin-bottom: 30px;
     gap: 15px;
     flex-wrap: wrap;
@@ -1155,9 +1200,7 @@ $breakpoints: (
           margin-bottom: 10px;
           line-height: 1.3;
           min-height: 36px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           text-align: center;
         }
 
@@ -1308,9 +1351,7 @@ $breakpoints: (
           margin-bottom: 10px;
           line-height: 1.3;
           min-height: 36px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           text-align: center;
         }
 
@@ -1461,9 +1502,7 @@ $breakpoints: (
           margin-bottom: 10px;
           line-height: 1.3;
           min-height: 36px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           text-align: center;
         }
 
@@ -1565,9 +1604,7 @@ $breakpoints: (
         height: 60px;
         background: linear-gradient(135deg, $success-color, $light-green);
         border-radius: $border-radius-full;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        @include flex-center;
         margin: 0 auto 15px;
 
         i {
@@ -1711,6 +1748,66 @@ $breakpoints: (
       }
     }
   }
+}
+
+// ===== DYNAMIC STYLES =====
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background: $primary-green;
+  color: $white;
+  border: none;
+  border-radius: $border-radius-full;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: $transition;
+  z-index: 1000;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  &:hover {
+    background: $light-green;
+    transform: translateY(-3px);
+  }
+}
+
+/* Floating Social Show/Hide */
+.floating-social {
+  opacity: 0;
+  visibility: hidden;
+  transition: $transition;
+
+  &.show {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* Navbar Scrolled */
+.navbar-scrolled {
+  background-color: rgba(45, 90, 39, 0.95) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px $shadow-light;
+}
+
+/* Lazy Loading */
+.lazy {
+  opacity: 0;
+  transition: opacity 0.3s;
+
+  &.loaded {
+    opacity: 1;
+  }
+}
 
   .reviews-carousel {
     display: flex;
@@ -1745,9 +1842,7 @@ $breakpoints: (
           background: $success-color;
           color: $white;
           border-radius: $border-radius-full;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           font-weight: 700;
           font-size: 16px;
           margin-right: 15px;
@@ -1776,9 +1871,7 @@ $breakpoints: (
           background: #4285f4;
           color: $white;
           border-radius: $border-radius-sm;
-          display: flex;
-          align-items: center;
-          justify-content: center;
+          @include flex-center;
           font-size: 12px;
           font-weight: 700;
         }
@@ -1823,9 +1916,7 @@ $breakpoints: (
       height: 40px;
       background: $white;
       border-radius: $border-radius-full;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      @include flex-center;
       box-shadow: 0 2px 10px $shadow-light;
       cursor: pointer;
       transition: $transition;
@@ -1857,7 +1948,6 @@ $breakpoints: (
       }
     }
   }
-}
 
 // ===== PROMO SECTION =====
 .promo-section {
@@ -2043,9 +2133,7 @@ $breakpoints: (
     width: 50px;
     height: 50px;
     border-radius: $border-radius-full;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    @include flex-center;
     color: $white;
     text-decoration: none;
     margin-bottom: 10px;

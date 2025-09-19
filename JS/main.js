@@ -80,7 +80,6 @@ $(document).ready(function() {
             grid.append(categoryHtml);
         });
         
-        // Bind click events cho categories
         grid.on('click', '.category-item', function() {
             const categoryName = $(this).data('category');
             searchFlowers(categoryName);
@@ -543,7 +542,6 @@ $(document).ready(function() {
         }
         
         function subscribeNewsletter(email) {
-            // Simulate API call
             $submitBtn.prop('disabled', true).text('Đang đăng ký...');
             
             setTimeout(() => {
@@ -881,70 +879,6 @@ $(document).ready(function() {
     };
 });
 
-const dynamicStyles = `
-<style>
-
-/* Back to Top Button */
-.back-to-top {
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    width: 50px;
-    height: 50px;
-    background: var(--primary-green);
-    color: var(--background-white);
-    border: none;
-    border-radius: var(--border-radius-full);
-    cursor: pointer;
-    opacity: 0;
-    visibility: hidden;
-    transition: var(--transition);
-    z-index: 1000;
-}
-
-.back-to-top.show {
-    opacity: 1;
-    visibility: visible;
-}
-
-.back-to-top:hover {
-    background: var(--light-green);
-    transform: translateY(-3px);
-}
-
-/* Floating Social Show/Hide */
-.floating-social {
-    opacity: 0;
-    visibility: hidden;
-    transition: var(--transition);
-}
-
-.floating-social.show {
-    opacity: 1;
-    visibility: visible;
-}
-
-/* Navbar Scrolled */
-.navbar-scrolled {
-    background-color: rgba(45, 90, 39, 0.95) !important;
-    backdrop-filter: blur(10px);
-    box-shadow: 0 2px 20px var(--shadow-light);
-}
-
-/* Lazy Loading */
-.lazy {
-    opacity: 0;
-    transition: opacity 0.3s;
-}
-
-.lazy.loaded {
-    opacity: 1;
-}
-</style>
-`;
-
-document.head.insertAdjacentHTML('beforeend', dynamicStyles);
-
 // ===== CART PAGE FUNCTIONALITY =====
 function initCartPage() {
     if (!window.location.pathname.includes('cart.html')) {
@@ -971,27 +905,19 @@ function loadCartItems() {
     try {
         let flowers = [];
         
-        const savedFlowers = localStorage.getItem('flowersData');
-        if (savedFlowers) {
-            flowers = JSON.parse(savedFlowers);
-        } else {
-            fetch('data/flowers.json')
-                .then(response => response.json())
-                .then(data => {
-                    flowers = data;
-                    localStorage.setItem('flowersData', JSON.stringify(data));
-                    renderCartItems(cart, flowers);
-                    updateCartSummary(cart);
-                })
-                .catch(error => {
-                    renderCartItems(cart, []);
-                    updateCartSummary(cart);
-                });
-            return;
-        }
-        
-        renderCartItems(cart, flowers);
-        updateCartSummary(cart);
+        fetch('data/flowers.json')
+            .then(response => response.json())
+            .then(data => {
+                flowers = data;
+                renderCartItems(cart, flowers);
+                updateCartSummary(cart);
+            })
+            .catch(error => {
+                console.error('Error loading flowers data:', error);
+                renderCartItems(cart, []);
+                updateCartSummary(cart);
+            });
+        return;
     } catch (error) {
         renderCartItems(cart, []);
         updateCartSummary(cart);
@@ -1003,34 +929,27 @@ function renderCartItems(cart, flowers) {
     cartItemsContainer.innerHTML = '';
 
     cart.forEach(cartItem => {
-        const product = flowers.find(flower => flower.id === cartItem.id) || {
-            id: cartItem.id,
-            name: cartItem.name || 'Sản phẩm không xác định',
-            price: cartItem.price || 0,
-            image: cartItem.image || 'https://via.placeholder.com/80x80'
-        };
-
-        const subtotal = product.price * cartItem.quantity;
-        const formattedPrice = formatPrice(product.price);
+        const subtotal = cartItem.price * cartItem.quantity;
+        const formattedPrice = formatPrice(cartItem.price);
         const formattedSubtotal = formatPrice(subtotal);
 
         const cartItemHTML = `
-            <div class="cart-item" data-product-id="${product.id}">
+            <div class="cart-item" data-product-id="${cartItem.id}">
                 <div class="product-info">
-                    <button class="remove-btn" onclick="removeFromCart(${product.id})">
+                    <button class="remove-btn" onclick="removeFromCart(${cartItem.id})">
                         <i class="fas fa-times"></i>
                     </button>
-                    <img src="${product.image}" alt="${product.name}" class="product-image">
+                    <img src="${cartItem.image}" alt="${cartItem.name}" class="product-image">
                     <div class="product-details">
-                        <h4 class="product-name">${product.name}</h4>
+                        <h4 class="product-name">${cartItem.name}</h4>
                     </div>
                 </div>
                 <div class="product-price">${formattedPrice}</div>
                 <div class="quantity-controls">
-                    <button class="quantity-btn" onclick="updateQuantity(${product.id}, -1)">-</button>
+                    <button class="quantity-btn" onclick="updateQuantity(${cartItem.id}, -1)">-</button>
                     <input type="number" class="quantity-input" value="${cartItem.quantity}" 
-                           min="1" onchange="updateQuantityInput(${product.id}, this.value)">
-                    <button class="quantity-btn" onclick="updateQuantity(${product.id}, 1)">+</button>
+                           min="1" onchange="updateQuantityInput(${cartItem.id}, this.value)">
+                    <button class="quantity-btn" onclick="updateQuantity(${cartItem.id}, 1)">+</button>
                 </div>
                 <div class="item-subtotal">${formattedSubtotal}</div>
             </div>
@@ -1046,8 +965,8 @@ function updateCartSummary(cart) {
         return sum + (product.price * item.quantity);
     }, 0);
 
-    document.getElementById('cart-subtotal').textContent = formatPrice(subtotal);
-    document.getElementById('cart-total').textContent = formatPrice(subtotal);
+    $('#cart-subtotal').text(formatPrice(subtotal));
+    $('#cart-total').text(formatPrice(subtotal));
 }
 
 function formatPrice(price) {
@@ -1134,7 +1053,6 @@ function updateCartCount() {
 }
 
 function bindCartEvents() {
-    // Add to cart events
     $(document).on('click', '.add-to-cart', function(e) {
         e.preventDefault();
         e.stopPropagation();
@@ -1151,7 +1069,6 @@ function bindCartEvents() {
         addToCart(productId, productName, productPrice, productImage);
     });
 
-    // Search results add to cart events
     $(document).on('click', '.search-results__product-card-add-btn', function(e) {
         e.stopPropagation();
         const productId = parseInt($(this).data('product-id'));
@@ -1162,7 +1079,6 @@ function bindCartEvents() {
         addToCart(productId, productName, productPrice, productImage);
     });
 
-    // Checkout button
     const checkoutBtn = document.getElementById('btn-checkout');
     if (checkoutBtn) {
         checkoutBtn.addEventListener('click', function() {
